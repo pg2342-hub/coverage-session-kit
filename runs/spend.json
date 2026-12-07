@@ -1,0 +1,21 @@
+{
+ "entries": [
+  {
+   "batch": "msgbatch_01QiPprEV2DUXD1qVMotnRHj",
+   "date": "2026-12-07",
+   "tag": "pilot",
+   "runs": [
+    1
+   ],
+   "requests": 40,
+   "tokens": {
+    "input": 5787,
+    "output": 66097,
+    "cache_read": 172773,
+    "cache_write": 57591
+   },
+   "usd": 0.83
+  }
+ ],
+ "total_usd": 0.83
+}
