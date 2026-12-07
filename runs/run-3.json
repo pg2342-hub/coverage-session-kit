@@ -1,0 +1,3490 @@
+{
+ "model": "claude-opus-5-5",
+ "batch": "msgbatch_01LmYCF38wvkkR59oiTkRZDk",
+ "run": 3,
+ "recorded": "2026-12-07T10:38:28.302199+00:00",
+ "answers": [
+  {
+   "deal": "air",
+   "workflow": "snapshot",
+   "status": "succeeded",
+   "output": {
+    "answer": "AAR Corp has agreed to buy a 65% controlling stake in MRO Holdings, an Americas-based heavy airframe maintenance, repair and overhaul provider with approximately 10,000 professionals and 115 lines of capacity, at an implied enterprise value of $4.0 billion, which AAR frames as 10.7x calendar 2026 adjusted EBITDA after including $75 million of run-rate cost synergies and netting about $150 million of tax benefits (roughly 14.0x on the $285 million of standalone expected adjusted EBITDA). MRO Holdings is expected to generate about $1.0 billion of sales in calendar 2026 at a margin of approximately 27%. AAR pays an equity value of approximately $1.8 billion for the 65% and repays approximately $1.3 billion of target debt; the price is paid in a mix of cash and AAR stock, though the release does not split the equity value between the two. Funding is approximately $2.1 billion of new debt backed by a committed bridge, approximately $780 million of AAR stock issued to the MRO Holdings sellers and a $230 million PIPE led by The Pritzker Organization, with net leverage of about 3.6x at closing, options to buy the remaining 35% over time, and closing expected in AAR's fiscal third quarter ending February 2027, subject to regulatory approvals.",
+    "figures": [
+     {
+      "id": "f1",
+      "label": "Controlling interest acquired",
+      "value": 65,
+      "unit": "percent",
+      "kind": "stated",
+      "quote": "definitive agreement to acquire a 65% controlling",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f2",
+      "label": "Implied enterprise value",
+      "value": 4000,
+      "unit": "usd_m",
+      "kind": "stated",
+      "quote": "interest in MRO Holdings at an implied enterprise value of $4.0 billion.",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f3",
+      "label": "EV / CY2026 adj. EBITDA incl. synergies, net of tax benefits",
+      "value": 10.7,
+      "unit": "multiple",
+      "kind": "stated",
+      "quote": "This represents 10.7x MRO Holdings",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f4",
+      "label": "Run-rate cost synergies",
+      "value": 75,
+      "unit": "usd_m",
+      "kind": "stated",
+      "quote": "year 2026 adjusted EBITDA, including $75 million in anticipated run-rate cost synergies",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f5",
+      "label": "PV of transaction-related tax benefits",
+      "value": 150,
+      "unit": "usd_m",
+      "kind": "stated",
+      "quote": "an expected present value of approximately $150 million",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f6",
+      "label": "MRO Holdings employees",
+      "value": 10000,
+      "unit": "count",
+      "kind": "stated",
+      "quote": "team of approximately 10,000 professionals and 115 lines of airframe maintenance capacity",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f7",
+      "label": "MRO Holdings lines of capacity",
+      "value": 115,
+      "unit": "count",
+      "kind": "stated",
+      "quote": "team of approximately 10,000 professionals and 115 lines of airframe maintenance capacity",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f8",
+      "label": "MRO Holdings CY2026E adjusted EBITDA",
+      "value": 285,
+      "unit": "usd_m",
+      "kind": "stated",
+      "quote": "approximately $1.0 billion of sales and $285 million of adjusted EBITDA",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f9",
+      "label": "Headline EV / CY2026E adj. EBITDA, pre-synergies",
+      "value": 14.0,
+      "unit": "multiple",
+      "kind": "computed",
+      "quote": "",
+      "fact": "",
+      "formula": "f2 / f8"
+     },
+     {
+      "id": "f10",
+      "label": "MRO Holdings CY2026E sales",
+      "value": 1000,
+      "unit": "usd_m",
+      "kind": "stated",
+      "quote": "approximately $1.0 billion of sales and $285 million of adjusted EBITDA",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f11",
+      "label": "MRO Holdings CY2026E adj. EBITDA margin",
+      "value": 27,
+      "unit": "percent",
+      "kind": "stated",
+      "quote": "EBITDA margin of approximately 27%.",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f12",
+      "label": "Equity value for 65% stake",
+      "value": 1800,
+      "unit": "usd_m",
+      "kind": "stated",
+      "quote": "for an equity value of approximately $1.8 billion",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f13",
+      "label": "Target debt repaid",
+      "value": 1300,
+      "unit": "usd_m",
+      "kind": "stated",
+      "quote": "AAR will also repay approximately $1.3 billion of MRO Holdings",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f14",
+      "label": "New debt financing",
+      "value": 2100,
+      "unit": "usd_m",
+      "kind": "stated",
+      "quote": "through approximately $2.1 billion of new debt",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f15",
+      "label": "AAR equity issued to sellers",
+      "value": 780,
+      "unit": "usd_m",
+      "kind": "stated",
+      "quote": "approximately $780 million of equity",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f16",
+      "label": "PIPE proceeds",
+      "value": 230,
+      "unit": "usd_m",
+      "kind": "stated",
+      "quote": "approximately $230 million of proceeds from a private investment",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f17",
+      "label": "Net leverage at closing",
+      "value": 3.6,
+      "unit": "multiple",
+      "kind": "stated",
+      "quote": "AAR expects net leverage at closing to be approximately 3.6x",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f18",
+      "label": "Remaining interest subject to options",
+      "value": 35,
+      "unit": "percent",
+      "kind": "stated",
+      "quote": "option to acquire the remaining 35% ownership interest",
+      "fact": "",
+      "formula": ""
+     }
+    ],
+    "not_disclosed": [
+     "Split of the approximately $1.8 billion equity value between cash and AAR stock",
+     "Pricing or valuation mechanism for the options on the remaining 35%",
+     "Termination fee amount"
+    ],
+    "banker_prompt": "Give me the one-paragraph version of AAR Corp's announced acquisition of a 65% stake in MRO Holdings: who they are buying, what it does, the headline price, how it is paid and funded, and when it is expected to close.",
+    "follow_up": "How does AAR's pro forma margin and leverage path change after the MRO Holdings deal, and what does the release say about getting from 3.6x back to the 2.0x to 2.5x target range?"
+   },
+   "stop_reason": "end_turn"
+  },
+  {
+   "deal": "air",
+   "workflow": "scale",
+   "status": "succeeded",
+   "output": {
+    "answer": "AAR's headline price for MRO Holdings is an implied enterprise value of $4.0 billion, which is about 120.9% of AAR's latest fiscal-year revenue of $3,308.0 million and roughly 3827.8% of its $104.5 million cash balance as of August 31, 2026. The initial step buys a 65% stake for an equity value of approximately $1.8 billion. That makes this a transformational, bet-the-balance-sheet deal: the price exceeds AAR's annual revenue, and AAR cannot fund it from cash on hand, so the release relies on new debt and equity issuance.",
+    "figures": [
+     {
+      "id": "f1",
+      "label": "Implied enterprise value (headline price)",
+      "value": 4000,
+      "unit": "usd_m",
+      "kind": "stated",
+      "quote": "interest in MRO Holdings at an implied enterprise value of $4.0 billion",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f2",
+      "label": "AAR revenue, FY ended 2026-05-31",
+      "value": 3308.0,
+      "unit": "usd_m",
+      "kind": "fact",
+      "quote": "",
+      "fact": "revenue_fy",
+      "formula": ""
+     },
+     {
+      "id": "f3",
+      "label": "AAR cash and cash equivalents, 2026-08-31",
+      "value": 104.5,
+      "unit": "usd_m",
+      "kind": "fact",
+      "quote": "",
+      "fact": "cash_latest",
+      "formula": ""
+     },
+     {
+      "id": "f4",
+      "label": "Headline price as % of revenue",
+      "value": 120.9,
+      "unit": "percent",
+      "kind": "computed",
+      "quote": "",
+      "fact": "",
+      "formula": "f1 / f2 * 100"
+     },
+     {
+      "id": "f5",
+      "label": "Headline price as % of cash",
+      "value": 3827.8,
+      "unit": "percent",
+      "kind": "computed",
+      "quote": "",
+      "fact": "",
+      "formula": "f1 / f3 * 100"
+     },
+     {
+      "id": "f6",
+      "label": "Initial stake acquired",
+      "value": 65,
+      "unit": "percent",
+      "kind": "stated",
+      "quote": "AAR will initially acquire a 65% interest in MRO Holdings for an equity value of approximately $1.8 billion",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f7",
+      "label": "Equity value for initial 65% stake",
+      "value": 1800,
+      "unit": "usd_m",
+      "kind": "stated",
+      "quote": "AAR will initially acquire a 65% interest in MRO Holdings for an equity value of approximately $1.8 billion",
+      "fact": "",
+      "formula": ""
+     }
+    ],
+    "not_disclosed": [],
+    "banker_prompt": "How big is the MRO Holdings deal for AAR Corp? Compare the $4.0 billion price with AAR's revenue and cash on hand.",
+    "follow_up": "How is AAR funding the MRO Holdings deal, and what net leverage does it expect at closing versus its current long-term debt?"
+   },
+   "stop_reason": "end_turn"
+  },
+  {
+   "deal": "air",
+   "workflow": "valuation",
+   "status": "succeeded",
+   "output": {
+    "answer": "AAR is paying an implied enterprise value of $4.0 billion for MRO Holdings (for a 65% controlling stake), which the release states is 10.7x MRO Holdings' forecasted calendar 2026 adjusted EBITDA. That stated multiple is flattered: it adds $75 million of anticipated run-rate cost synergies to EBITDA and nets out transaction-related tax benefits with an expected present value of about $150 million from the price. On the headline basis, $4.0 billion over expected calendar 2026 adjusted EBITDA of $285 million is about 14.0x before synergies and tax benefits. On sales, $4.0 billion over roughly $1.0 billion of expected calendar 2026 sales is about 4.0x.",
+    "figures": [
+     {
+      "id": "f1",
+      "label": "Implied enterprise value of MRO Holdings",
+      "value": 4000,
+      "unit": "usd_m",
+      "kind": "stated",
+      "quote": "at an implied enterprise value of $4.0 billion",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f2",
+      "label": "Stated EV / CY2026 adjusted EBITDA incl. synergies, net of tax benefits",
+      "value": 10.7,
+      "unit": "multiple",
+      "kind": "stated",
+      "quote": "This represents 10.7x MRO Holdings’ forecasted full calendar",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f3",
+      "label": "Anticipated run-rate cost synergies",
+      "value": 75,
+      "unit": "usd_m",
+      "kind": "stated",
+      "quote": "including $75 million in anticipated run-rate cost synergies and net of transaction-related tax benefits with",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f4",
+      "label": "PV of transaction-related tax benefits",
+      "value": 150,
+      "unit": "usd_m",
+      "kind": "stated",
+      "quote": "an expected present value of approximately $150 million",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f5",
+      "label": "MRO Holdings expected CY2026 adjusted EBITDA",
+      "value": 285,
+      "unit": "usd_m",
+      "kind": "stated",
+      "quote": "$1.0 billion of sales and $285 million of adjusted EBITDA",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f6",
+      "label": "MRO Holdings expected CY2026 sales",
+      "value": 1000,
+      "unit": "usd_m",
+      "kind": "stated",
+      "quote": "$1.0 billion of sales and $285 million of adjusted EBITDA",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f7",
+      "label": "Headline EV / CY2026 adjusted EBITDA (pre-synergy, gross of tax benefits)",
+      "value": 14.0,
+      "unit": "multiple",
+      "kind": "computed",
+      "quote": "",
+      "fact": "",
+      "formula": "f1 / f5"
+     },
+     {
+      "id": "f8",
+      "label": "EV / CY2026 sales",
+      "value": 4.0,
+      "unit": "multiple",
+      "kind": "computed",
+      "quote": "",
+      "fact": "",
+      "formula": "f1 / f6"
+     }
+    ],
+    "not_disclosed": [],
+    "banker_prompt": "What multiple is AAR Corp paying for its 65% stake in MRO Holdings, and on what earnings or sales figure?",
+    "follow_up": "How is the $4.0 billion enterprise value funded between the $2.1 billion of new debt, the equity issued to MRO Holdings shareholders and the PIPE, and what does that do to AAR's net leverage at close?"
+   },
+   "stop_reason": "end_turn"
+  },
+  {
+   "deal": "air",
+   "workflow": "call_prep",
+   "status": "succeeded",
+   "output": {
+    "answer": "AAR is buying a 65% controlling interest in MRO Holdings at a $4.0 billion implied enterprise value (10.7x calendar 2026 adjusted EBITDA, including run-rate synergies and net of tax benefits). It frames heavy maintenance as the anchor of its Parts, Repair, and Software platform: it would become the largest heavy maintenance MRO in the world, servicing nearly 3,000 aircraft per year, and expects that scale to push volume into its component MRO, OEM distribution and software data businesses. The release also says the deal lifts AAR's adjusted EBITDA margin from approximately 12% to 16% before synergies, with net leverage of approximately 3.6x at closing. The question for a peer CFO is whether, with AAR controlling that much Americas airframe capacity, they are seeing airline heavy-check and downstream component work consolidate toward integrated providers, and whether that changes how they weigh owning heavy maintenance capacity against partnering for it.",
+    "figures": [
+     {
+      "id": "f1",
+      "label": "Controlling interest acquired in MRO Holdings",
+      "value": 65,
+      "unit": "percent",
+      "kind": "stated",
+      "quote": "definitive agreement to acquire a 65% controlling",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f2",
+      "label": "Implied enterprise value",
+      "value": 4000,
+      "unit": "usd_m",
+      "kind": "stated",
+      "quote": "interest in MRO Holdings at an implied enterprise value of $4.0 billion",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f3",
+      "label": "EV / CY2026 adjusted EBITDA incl. synergies and tax benefits",
+      "value": 10.7,
+      "unit": "multiple",
+      "kind": "stated",
+      "quote": "This represents 10.7x MRO Holdings’ forecasted full calendar",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f4",
+      "label": "AAR standalone adjusted EBITDA margin (approx.)",
+      "value": 12,
+      "unit": "percent",
+      "kind": "stated",
+      "quote": "12% to 16%, before synergies",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f5",
+      "label": "Pro forma adjusted EBITDA margin before synergies (approx.)",
+      "value": 16,
+      "unit": "percent",
+      "kind": "stated",
+      "quote": "12% to 16%, before synergies",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f6",
+      "label": "Combined aircraft serviced per year",
+      "value": 3000,
+      "unit": "count",
+      "kind": "stated",
+      "quote": "servicing a combined total of nearly 3,000 aircraft per year",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f7",
+      "label": "Expected net leverage at closing",
+      "value": 3.6,
+      "unit": "multiple",
+      "kind": "stated",
+      "quote": "AAR expects net leverage at closing to be approximately 3.6x, including run-rate synergies.",
+      "fact": "",
+      "formula": ""
+     }
+    ],
+    "not_disclosed": [],
+    "banker_prompt": "I cover aerospace aftermarket names. What does AAR's agreement to acquire a 65% controlling interest in MRO Holdings tell me strategically, and what should I ask a peer's CFO?",
+    "follow_up": "How do the option terms for the remaining 35% of MRO Holdings and AAR's deleveraging path affect its capacity for further aftermarket M&A over the next few years?"
+   },
+   "stop_reason": "end_turn"
+  },
+  {
+   "deal": "altg",
+   "workflow": "snapshot",
+   "status": "succeeded",
+   "output": {
+    "answer": "Alta Equipment Group (ALTG) has agreed to acquire Jackson Group Peterbilt (JGP), a full-service Peterbilt commercial truck dealership group with 34 locations in the western U.S. selling new and used trucks plus parts, service, leasing and body shop work, which generated approximately $906 million of revenue and $63.3 million of Adjusted EBITDA for the LTM ended September 30, 2026. The estimated enterprise value is approximately $399 million, or about 6.3x LTM Adjusted EBITDA (about 5.7x after roughly $40 million of estimated tax benefits), paid in a mix of cash and Alta common stock, with the seller taking $30 million of the consideration in Alta stock. Funding is anchored by a $338.4 million investment from Viking Global Investors in new non-voting Series B Convertible Preferred Stock that ranks pari passu with common; the release does not break out the cash portion of the consideration or any new debt financing. Closing is expected in the first quarter of 2027, subject to Alta stockholder approval of the share issuance and regulatory and other third-party approvals.",
+    "figures": [
+     {
+      "id": "f1",
+      "label": "JGP locations",
+      "value": 34,
+      "unit": "count",
+      "kind": "stated",
+      "quote": "a premier Peterbilt dealership platform with 34 locations in the western U.S.",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f2",
+      "label": "JGP LTM revenue",
+      "value": 906,
+      "unit": "usd_m",
+      "kind": "stated",
+      "quote": "JGP generated approximately $906 million in revenue and $63.3 million in Adjusted EBITDA for the trailing 12 months ended September 30, 2026.",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f3",
+      "label": "JGP LTM Adjusted EBITDA",
+      "value": 63.3,
+      "unit": "usd_m",
+      "kind": "stated",
+      "quote": "JGP generated approximately $906 million in revenue and $63.3 million in Adjusted EBITDA for the trailing 12 months ended September 30, 2026.",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f4",
+      "label": "Estimated enterprise value",
+      "value": 399,
+      "unit": "usd_m",
+      "kind": "stated",
+      "quote": "an estimated enterprise value of approximately $399 million",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f5",
+      "label": "EV / LTM Adjusted EBITDA",
+      "value": 6.3,
+      "unit": "multiple",
+      "kind": "stated",
+      "quote": "representing approximately 6.3x LTM Adjusted EBITDA as of September 30, 2026",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f6",
+      "label": "EV / LTM Adjusted EBITDA net of tax benefits",
+      "value": 5.7,
+      "unit": "multiple",
+      "kind": "stated",
+      "quote": "approximately 5.7x LTM Adjusted EBITDA after giving effect to approximately $40 million of estimated tax benefits associated with the transaction",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f7",
+      "label": "Estimated tax benefits",
+      "value": 40,
+      "unit": "usd_m",
+      "kind": "stated",
+      "quote": "approximately $40 million of estimated tax benefits associated with the transaction",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f8",
+      "label": "Seller stock consideration",
+      "value": 30,
+      "unit": "usd_m",
+      "kind": "stated",
+      "quote": "receiving $30 million of deal consideration in common stock at $6.33 per share",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f9",
+      "label": "Viking Series B investment",
+      "value": 338.4,
+      "unit": "usd_m",
+      "kind": "stated",
+      "quote": "Affiliates of Viking have agreed to invest $338.4 million in Alta’s new Series B Convertible Preferred Stock.",
+      "fact": "",
+      "formula": ""
+     }
+    ],
+    "not_disclosed": [
+     "Cash portion of the purchase consideration",
+     "Any new debt financing or use of existing credit facilities to fund the acquisition",
+     "Termination or break fees"
+    ],
+    "banker_prompt": "Give me the one-paragraph version of Alta Equipment Group's announced acquisition of Jackson Group Peterbilt: what JGP does, the headline price and multiple, how it is paid and funded, and when it is expected to close.",
+    "follow_up": "How does the deal change Alta's net leverage pro forma, and what ownership will Viking and the JGP seller hold after closing?"
+   },
+   "stop_reason": "end_turn"
+  },
+  {
+   "deal": "altg",
+   "workflow": "scale",
+   "status": "succeeded",
+   "output": {
+    "answer": "Alta's agreed enterprise value for Jackson Group Peterbilt is approximately $399 million, which equals about 21.7% of Alta's FY2025 revenue of $1,835.9 million. The price is about 1,830.3% of Alta's cash and cash equivalents of $21.8 million at September 30, 2026, so the company cannot fund the deal from its balance sheet. Funding comes from cash and stock, including a $338.4 million Viking strategic investment and $30 million of common stock issued to the seller. The release does not break out the exact cash portion of the consideration or the equity purchase price separately from enterprise value.",
+    "figures": [
+     {
+      "id": "f1",
+      "label": "JGP estimated enterprise value",
+      "value": 399,
+      "unit": "usd_m",
+      "kind": "stated",
+      "quote": "Alta has agreed to acquire JGP for an estimated enterprise value of approximately $399 million",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f2",
+      "label": "Alta revenue FY2025",
+      "value": 1835.9,
+      "unit": "usd_m",
+      "kind": "fact",
+      "quote": "",
+      "fact": "revenue_fy",
+      "formula": ""
+     },
+     {
+      "id": "f3",
+      "label": "Alta cash and cash equivalents at 2026-09-30",
+      "value": 21.8,
+      "unit": "usd_m",
+      "kind": "fact",
+      "quote": "",
+      "fact": "cash_latest",
+      "formula": ""
+     },
+     {
+      "id": "f4",
+      "label": "Deal EV as % of Alta FY2025 revenue",
+      "value": 21.7,
+      "unit": "percent",
+      "kind": "computed",
+      "quote": "",
+      "fact": "",
+      "formula": "f1 / f2 * 100"
+     },
+     {
+      "id": "f5",
+      "label": "Deal EV as % of Alta latest cash",
+      "value": 1830.3,
+      "unit": "percent",
+      "kind": "computed",
+      "quote": "",
+      "fact": "",
+      "formula": "f1 / f3 * 100"
+     },
+     {
+      "id": "f6",
+      "label": "Viking strategic investment",
+      "value": 338.4,
+      "unit": "usd_m",
+      "kind": "stated",
+      "quote": "Affiliates of Viking have agreed to invest $338.4 million in Alta’s new Series B Convertible Preferred Stock.",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f7",
+      "label": "Seller stock consideration",
+      "value": 30,
+      "unit": "usd_m",
+      "kind": "stated",
+      "quote": "receiving $30 million of deal consideration in common stock at $6.33 per share",
+      "fact": "",
+      "formula": ""
+     }
+    ],
+    "not_disclosed": [
+     "Split of cash versus stock in total consideration (beyond the $30 million to the seller)",
+     "Equity purchase price separate from enterprise value"
+    ],
+    "banker_prompt": "How big is the Jackson Group Peterbilt acquisition for Alta Equipment Group? Compare the $399 million price with Alta's revenue and cash on hand.",
+    "follow_up": "How does the 6.3x LTM Adjusted EBITDA multiple and the pro forma net leverage path from 4.8x to 3.6x compare with Alta's new 2.0x–3.0x leverage target?"
+   },
+   "stop_reason": "end_turn"
+  },
+  {
+   "deal": "altg",
+   "workflow": "valuation",
+   "status": "succeeded",
+   "output": {
+    "answer": "Alta is paying an estimated enterprise value of approximately $399 million for Jackson Group Peterbilt, which the release puts at approximately 6.3x JGP's LTM Adjusted EBITDA of $63.3 million for the twelve months ended September 30, 2026. Net of approximately $40 million of estimated transaction tax benefits, the stated multiple falls to approximately 5.7x the same LTM Adjusted EBITDA. On JGP's LTM revenue of approximately $906 million, the same enterprise value implies about 0.44x sales. That EBITDA is management's adjusted figure, which includes a rent normalization and due-diligence add-backs. The release gives no forward (2026E or 2027E) EBITDA or synergy figure, so there is no forward multiple.",
+    "figures": [
+     {
+      "id": "f1",
+      "label": "JGP estimated enterprise value",
+      "value": 399,
+      "unit": "usd_m",
+      "kind": "stated",
+      "quote": "an estimated enterprise value of approximately $399 million",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f2",
+      "label": "EV / LTM Adjusted EBITDA (stated)",
+      "value": 6.3,
+      "unit": "multiple",
+      "kind": "stated",
+      "quote": "representing approximately 6.3x LTM Adjusted EBITDA as of September 30, 2026",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f3",
+      "label": "JGP LTM Adjusted EBITDA (9/30/2026)",
+      "value": 63.3,
+      "unit": "usd_m",
+      "kind": "stated",
+      "quote": "JGP generated approximately $906 million in revenue and $63.3 million in Adjusted EBITDA for the trailing 12 months ended September 30, 2026.",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f4",
+      "label": "Estimated tax benefits",
+      "value": 40,
+      "unit": "usd_m",
+      "kind": "stated",
+      "quote": "after giving effect to approximately $40 million of estimated tax benefits associated with the transaction",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f5",
+      "label": "EV net of tax benefits / LTM Adjusted EBITDA (stated)",
+      "value": 5.7,
+      "unit": "multiple",
+      "kind": "stated",
+      "quote": "or approximately 5.7x LTM Adjusted EBITDA after giving effect to approximately $40 million of estimated tax benefits",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f6",
+      "label": "JGP LTM revenue (9/30/2026)",
+      "value": 906,
+      "unit": "usd_m",
+      "kind": "stated",
+      "quote": "JGP generated approximately $906 million in revenue",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f7",
+      "label": "EV / LTM revenue",
+      "value": 0.44,
+      "unit": "multiple",
+      "kind": "computed",
+      "quote": "",
+      "fact": "",
+      "formula": "f1 / f6"
+     }
+    ],
+    "not_disclosed": [
+     "Forward (2026E or 2027E) JGP Adjusted EBITDA or revenue",
+     "Expected cost or revenue synergies",
+     "Equity purchase price and the full cash versus stock split of consideration (only $30 million of seller stock is specified)"
+    ],
+    "banker_prompt": "What multiple is Alta Equipment Group paying for Jackson Group Peterbilt, and on what earnings or sales figure?",
+    "follow_up": "How much of JGP's $63.3 million LTM Adjusted EBITDA depends on the rent normalization and due-diligence adjustments, and what multiple results on reported EBITDA of $72.0 million?"
+   },
+   "stop_reason": "end_turn"
+  },
+  {
+   "deal": "altg",
+   "workflow": "call_prep",
+   "status": "succeeded",
+   "output": {
+    "answer": "Alta is paying approximately $399 million, or about 6.3x JGP's LTM Adjusted EBITDA of $63.3 million, to add commercial trucks as a third scaled segment through a Peterbilt platform with 34 locations, taking the combined network to 119 locations. Management frames the deal as an earnings-quality and deleveraging story rather than a growth bet: it says absorption improves from 77% to 89% pro forma, and net leverage falls from about 4.8x to 3.7x, helped by a $338.4 million investment from Viking. For a peer CFO, ask: given that Alta is buying an OEM-protected truck dealer at roughly 6.3x to raise aftermarket absorption and pay down debt, would you consider adding an adjacent dealership vertical, and at what multiple would you underwrite it?",
+    "figures": [
+     {
+      "id": "f1",
+      "label": "JGP estimated enterprise value",
+      "value": 399,
+      "unit": "usd_m",
+      "kind": "stated",
+      "quote": "approximately $399 million, representing approximately 6.3x LTM Adjusted EBITDA as of September 30, 2026",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f2",
+      "label": "EV / LTM Adjusted EBITDA",
+      "value": 6.3,
+      "unit": "multiple",
+      "kind": "stated",
+      "quote": "approximately $399 million, representing approximately 6.3x LTM Adjusted EBITDA as of September 30, 2026",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f3",
+      "label": "JGP LTM Adjusted EBITDA",
+      "value": 63.3,
+      "unit": "usd_m",
+      "kind": "stated",
+      "quote": "$63.3 million in Adjusted EBITDA",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f4",
+      "label": "JGP locations",
+      "value": 34,
+      "unit": "count",
+      "kind": "stated",
+      "quote": "34 locations in the western U.S.",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f5",
+      "label": "Combined locations",
+      "value": 119,
+      "unit": "count",
+      "kind": "stated",
+      "quote": "119 locations across 22 U.S. states",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f6",
+      "label": "Absorption before",
+      "value": 77,
+      "unit": "percent",
+      "kind": "stated",
+      "quote": "improving absorption from 77% to 89% on a proforma basis",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f7",
+      "label": "Absorption pro forma",
+      "value": 89,
+      "unit": "percent",
+      "kind": "stated",
+      "quote": "improving absorption from 77% to 89% on a proforma basis",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f8",
+      "label": "Net leverage before",
+      "value": 4.8,
+      "unit": "multiple",
+      "kind": "stated",
+      "quote": "expects net leverage to decline from approximately 4.8x to 3.7x proforma",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f9",
+      "label": "Net leverage pro forma",
+      "value": 3.7,
+      "unit": "multiple",
+      "kind": "stated",
+      "quote": "expects net leverage to decline from approximately 4.8x to 3.7x proforma",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f10",
+      "label": "Viking strategic investment",
+      "value": 338.4,
+      "unit": "usd_m",
+      "kind": "stated",
+      "quote": "$338.4 million strategic investment from entities managed by Viking Global Investors LP",
+      "fact": "",
+      "formula": ""
+     }
+    ],
+    "not_disclosed": [
+     "Cash versus stock split of the purchase consideration beyond the $30 million of seller stock",
+     "Quantified synergies"
+    ],
+    "banker_prompt": "I cover equipment dealer names. What does Alta's acquisition of Jackson Group Peterbilt tell me, and what should I ask a peer's CFO?",
+    "follow_up": "How does the approximately 5.7x tax-adjusted multiple compare with what Alta itself trades at, and how much does the Viking equity drive the leverage step-down?"
+   },
+   "stop_reason": "end_turn"
+  },
+  {
+   "deal": "cdnl",
+   "workflow": "snapshot",
+   "status": "succeeded",
+   "output": {
+    "answer": "Cardinal Infrastructure Group (CDNL) has agreed to buy Hughes Brothers Construction, a founder-led Central Florida heavy civil and site development contractor (underground utilities, site prep, earthwork, sewer, gas mains, roadway) with 500+ employees, TTM revenue of more than $220 million as of June 30, 2026 and ~$350 million of backlog. The headline price is $357.5 million, plus an earnout of up to $97.5 million tied to Hughes Brothers' 2026 adjusted EBITDA, for total potential value of approximately $455 million. Consideration is a mix of cash and Cardinal Class A stock, with a 180-day lock-up on the shares. The cash is funded with new debt and cash on hand, leaving pro forma net leverage at 1.4x against a stated maximum of 2.5x; close is expected in Q4 2026, subject to regulatory approvals and customary conditions. The release does not state the actual purchase multiple (only that it is 'consistent with Cardinal's typical range'), Hughes Brothers' EBITDA or margin, the cash/stock split, or the size of the new debt, and it is dated October 13 although the file shows October 19.",
+    "figures": [
+     {
+      "id": "f1",
+      "label": "Headline purchase price",
+      "value": 357.5,
+      "unit": "usd_m",
+      "kind": "stated",
+      "quote": "for $357.5 million",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f2",
+      "label": "Maximum earnout",
+      "value": 97.5,
+      "unit": "usd_m",
+      "kind": "stated",
+      "quote": "may earn additional consideration of up to $97.5 million",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f3",
+      "label": "Total potential transaction value",
+      "value": 455,
+      "unit": "usd_m",
+      "kind": "stated",
+      "quote": "bringing total potential transaction value to approximately $455 million",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f4",
+      "label": "Target TTM revenue (floor)",
+      "value": 220,
+      "unit": "usd_m",
+      "kind": "stated",
+      "quote": "TTM revenue of more than $220 million as of June 30, 2026",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f5",
+      "label": "Target backlog",
+      "value": 350,
+      "unit": "usd_m",
+      "kind": "stated",
+      "quote": "~$350 million in backlog provides significant visibility into future activity",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f6",
+      "label": "Pro forma net leverage",
+      "value": 1.4,
+      "unit": "multiple",
+      "kind": "stated",
+      "quote": "Proforma net leverage of 1.4x",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f7",
+      "label": "Maximum leverage target",
+      "value": 2.5,
+      "unit": "multiple",
+      "kind": "stated",
+      "quote": "stated maximum target of 2.5x",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f8",
+      "label": "Target employees",
+      "value": 500,
+      "unit": "count",
+      "kind": "stated",
+      "quote": "with 500+ employees",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f9",
+      "label": "Share lock-up period (days)",
+      "value": 180,
+      "unit": "count",
+      "kind": "stated",
+      "quote": "subject to a 180-day lock-up",
+      "fact": "",
+      "formula": ""
+     }
+    ],
+    "not_disclosed": [
+     "Explicit purchase price multiple (EV/EBITDA or EV/revenue)",
+     "Hughes Brothers EBITDA or EBITDA margin",
+     "Split between cash and stock consideration",
+     "Amount of new debt financing",
+     "Number of Cardinal shares to be issued",
+     "Earnout EBITDA thresholds"
+    ],
+    "banker_prompt": "Give me the one-paragraph version of Cardinal Infrastructure Group's acquisition of Hughes Brothers Construction: who they are buying, what it does, the headline price, how it is paid and funded, and when it is expected to close.",
+    "follow_up": "How big is Hughes Brothers relative to Cardinal's own FY2025 revenue, and what does that imply for Cardinal's scale and Florida exposure after the deal?"
+   },
+   "stop_reason": "end_turn"
+  },
+  {
+   "deal": "cdnl",
+   "workflow": "scale",
+   "status": "succeeded",
+   "output": {
+    "answer": "Cardinal is paying a headline $357.5 million for Hughes Brothers, which is 78.4% of Cardinal's FY2025 revenue of $456.0 million, so this is a very large deal relative to the buyer's size. Including the earnout of up to $97.5 million, total potential value of approximately $455 million would be 99.8% of that revenue. Cardinal's latest cash balance is not among the facts provided, so we cannot compare the price with cash on hand. The release says only that the cash portion will be funded with new debt plus cash on hand, at 1.4x pro forma net leverage.",
+    "figures": [
+     {
+      "id": "f1",
+      "label": "Headline purchase price",
+      "value": 357.5,
+      "unit": "usd_m",
+      "kind": "stated",
+      "quote": "The consideration of $357.5 million will be funded through a combination of cash and Cardinal Class A common stock",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f2",
+      "label": "Cardinal revenue FY2025",
+      "value": 456.0,
+      "unit": "usd_m",
+      "kind": "fact",
+      "quote": "",
+      "fact": "revenue_fy",
+      "formula": ""
+     },
+     {
+      "id": "f3",
+      "label": "Headline price as % of buyer FY revenue",
+      "value": 78.4,
+      "unit": "percent",
+      "kind": "computed",
+      "quote": "",
+      "fact": "",
+      "formula": "f1 / f2 * 100"
+     },
+     {
+      "id": "f4",
+      "label": "Maximum earnout",
+      "value": 97.5,
+      "unit": "usd_m",
+      "kind": "stated",
+      "quote": "Selling stockholders may earn additional consideration of up to $97.5 million",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f5",
+      "label": "Total potential transaction value",
+      "value": 455,
+      "unit": "usd_m",
+      "kind": "stated",
+      "quote": "bringing total potential transaction value to approximately $455 million",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f6",
+      "label": "Total potential value as % of buyer FY revenue",
+      "value": 99.8,
+      "unit": "percent",
+      "kind": "computed",
+      "quote": "",
+      "fact": "",
+      "formula": "f5 / f2 * 100"
+     },
+     {
+      "id": "f7",
+      "label": "Pro forma net leverage",
+      "value": 1.4,
+      "unit": "multiple",
+      "kind": "stated",
+      "quote": "Proforma net leverage of 1.4x",
+      "fact": "",
+      "formula": ""
+     }
+    ],
+    "not_disclosed": [
+     "Cardinal's latest cash balance (not in SOURCE B), so the price as a percentage of cash on hand cannot be computed",
+     "Split of consideration between cash and stock, and the amount of new debt financing"
+    ],
+    "banker_prompt": "How big is Cardinal Infrastructure Group's $357.5 million acquisition of Hughes Brothers Construction for Cardinal? Compare the price with Cardinal's revenue and cash on hand.",
+    "follow_up": "What revenue multiple is Cardinal paying for Hughes Brothers based on its more than $220 million of TTM revenue, both at the headline price and including the earnout?"
+   },
+   "stop_reason": "end_turn"
+  },
+  {
+   "deal": "cdnl",
+   "workflow": "valuation",
+   "status": "succeeded",
+   "output": {
+    "answer": "The release does not state a multiple; it only says the price is at a multiple consistent with Cardinal's typical range for new market platform acquisitions, and it gives no Hughes Brothers EBITDA, so an EBITDA multiple cannot be computed. The only earnings or sales basis is TTM revenue of more than $220 million as of June 30, 2026. Against the $357.5 million upfront price, that implies at most 1.63x TTM revenue. Including the up to $97.5 million earn-out, total potential value is approximately $455 million, or at most 2.07x TTM revenue; both are ceilings because revenue is given only as a floor.",
+    "figures": [
+     {
+      "id": "f1",
+      "label": "Upfront purchase price",
+      "value": 357.5,
+      "unit": "usd_m",
+      "kind": "stated",
+      "quote": "for $357.5 million",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f2",
+      "label": "Hughes Brothers TTM revenue (floor) as of June 30, 2026",
+      "value": 220,
+      "unit": "usd_m",
+      "kind": "stated",
+      "quote": "TTM revenue of more than $220 million as of June 30, 2026",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f3",
+      "label": "Maximum earn-out",
+      "value": 97.5,
+      "unit": "usd_m",
+      "kind": "stated",
+      "quote": "may earn additional consideration of up to $97.5 million",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f4",
+      "label": "Total potential transaction value",
+      "value": 455,
+      "unit": "usd_m",
+      "kind": "stated",
+      "quote": "bringing total potential transaction value to approximately $455 million",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f5",
+      "label": "Implied upfront price / TTM revenue (ceiling)",
+      "value": 1.63,
+      "unit": "multiple",
+      "kind": "computed",
+      "quote": "",
+      "fact": "",
+      "formula": "f1 / f2"
+     },
+     {
+      "id": "f6",
+      "label": "Implied total potential value / TTM revenue (ceiling)",
+      "value": 2.07,
+      "unit": "multiple",
+      "kind": "computed",
+      "quote": "",
+      "fact": "",
+      "formula": "f4 / f2"
+     }
+    ],
+    "not_disclosed": [
+     "Stated purchase price multiple (release says only 'consistent with Cardinal's typical range')",
+     "Hughes Brothers EBITDA or adjusted EBITDA (TTM or 2026 estimate)",
+     "Exact Hughes Brothers TTM revenue (only 'more than $220 million')",
+     "Cash versus stock split of consideration"
+    ],
+    "banker_prompt": "What multiple is Cardinal Infrastructure Group paying for Hughes Brothers Construction, and on what earnings or sales figure?",
+    "follow_up": "How is the $357.5 million split between cash, new debt and Cardinal Class A stock, and what drives the pro forma net leverage of 1.4x?"
+   },
+   "stop_reason": "end_turn"
+  },
+  {
+   "deal": "cdnl",
+   "workflow": "call_prep",
+   "status": "succeeded",
+   "output": {
+    "answer": "Cardinal pitches the $357.5 million Hughes Brothers deal as a new-market platform that takes it into the fast-growing Central Florida market and gives it a base for further Florida M&A. The target is a turnkey, owned-fleet underground utility and site development business with TTM revenue of more than $220 million and ~$350 million in backlog, funded with cash, new debt and stock at pro forma net leverage of 1.4x against a 2.5x maximum target. On the disclosed numbers the upfront price is at most 1.6x TTM revenue for a target at least 48.2% the size of Cardinal's FY2025 revenue of $456.0 million, and up to $97.5 million of EBITDA-based earnout takes total potential value to approximately $455 million. Hughes Brothers' EBITDA, its margin and the actual purchase multiple are not disclosed. The question for a peer CFO is whether founder-led Southeast site contractors are now asking for earnout-heavy structures like this one, and whether that changes the peer's appetite to compete for Florida platforms.",
+    "figures": [
+     {
+      "id": "f1",
+      "label": "Upfront purchase price",
+      "value": 357.5,
+      "unit": "usd_m",
+      "kind": "stated",
+      "quote": "for $357.5 million, at a purchase price multiple consistent with Cardinal’s typical range",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f2",
+      "label": "Hughes Brothers TTM revenue (floor)",
+      "value": 220,
+      "unit": "usd_m",
+      "kind": "stated",
+      "quote": "TTM revenue of more than $220 million as of June 30, 2026",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f3",
+      "label": "Hughes Brothers backlog",
+      "value": 350,
+      "unit": "usd_m",
+      "kind": "stated",
+      "quote": "~$350 million in backlog provides significant visibility into future activity",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f4",
+      "label": "Pro forma net leverage",
+      "value": 1.4,
+      "unit": "multiple",
+      "kind": "stated",
+      "quote": "Proforma net leverage of 1.4x",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f5",
+      "label": "Maximum net leverage target",
+      "value": 2.5,
+      "unit": "multiple",
+      "kind": "stated",
+      "quote": "stated maximum target of 2.5x",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f6",
+      "label": "Maximum earnout",
+      "value": 97.5,
+      "unit": "usd_m",
+      "kind": "stated",
+      "quote": "additional consideration of up to $97.5 million",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f7",
+      "label": "Total potential transaction value",
+      "value": 455,
+      "unit": "usd_m",
+      "kind": "stated",
+      "quote": "bringing total potential transaction value to approximately $455 million",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f8",
+      "label": "Cardinal FY2025 revenue",
+      "value": 456.0,
+      "unit": "usd_m",
+      "kind": "fact",
+      "quote": "",
+      "fact": "revenue_fy",
+      "formula": ""
+     },
+     {
+      "id": "f9",
+      "label": "Upfront price / TTM revenue (ceiling, since revenue is a floor)",
+      "value": 1.6,
+      "unit": "multiple",
+      "kind": "computed",
+      "quote": "",
+      "fact": "",
+      "formula": "f1 / f2"
+     },
+     {
+      "id": "f10",
+      "label": "Target TTM revenue as % of Cardinal FY2025 revenue (floor)",
+      "value": 48.2,
+      "unit": "percent",
+      "kind": "computed",
+      "quote": "",
+      "fact": "",
+      "formula": "f2 / f8 * 100"
+     }
+    ],
+    "not_disclosed": [
+     "Hughes Brothers adjusted EBITDA (TTM or 2026 earnout target)",
+     "Hughes Brothers EBITDA margin",
+     "Actual purchase price multiple (release says only that it is consistent with Cardinal's typical range for new market platform acquisitions)",
+     "Cash versus stock split of the consideration",
+     "Amount of new debt financing"
+    ],
+    "banker_prompt": "I cover civil construction names. What does Cardinal Infrastructure's $357.5 million acquisition of Hughes Brothers Construction tell me, and what should I ask a peer's CFO?",
+    "follow_up": "How does Cardinal's 1.4x pro forma leverage after this deal compare with its capacity for the further Florida M&A it says Hughes Brothers is a platform for?"
+   },
+   "stop_reason": "end_turn"
+  },
+  {
+   "deal": "cgnx",
+   "workflow": "snapshot",
+   "status": "succeeded",
+   "output": {
+    "answer": "Cognex has agreed to buy RealSense, the Intel spin-out (founded 2014, separated 2025) that makes 3D depth-sensing cameras and perception software for robots, including mobile robots, quadrupeds and humanoids. The headline price is approximately $500 million, paid in cash and funded entirely from Cognex's existing cash and investments, with close expected in Q4 2026; separately, Cognex plans a $56.5 million three-year cash retention program at target and about $50 million of RSUs for RealSense employees. The release guides RealSense to $80 million to $90 million of 2026 revenue, more than 50% growth, which implies roughly 5.6x to 6.25x 2026 revenue on the headline price (our math, not a stated multiple, and before retention and RSU costs). The release does not state a multiple, EBITDA or profitability for the target; note that Cognex's last reported cash and equivalents were $302.5 million, so the funding also relies on investments that are not broken out in our facts.",
+    "figures": [
+     {
+      "id": "f1",
+      "label": "Headline purchase price",
+      "value": 500,
+      "unit": "usd_m",
+      "kind": "stated",
+      "quote": "Cognex will acquire RealSense for approximately $500 million, financed entirely from existing cash and investments on its balance sheet",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f2",
+      "label": "Cash retention program at target",
+      "value": 56.5,
+      "unit": "usd_m",
+      "kind": "stated",
+      "quote": "a three-year $56.5 million cash retention program at target for RealSense employees",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f3",
+      "label": "RSU grant value",
+      "value": 50,
+      "unit": "usd_m",
+      "kind": "stated",
+      "quote": "grant restricted stock units valued at approximately $50 million",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f4",
+      "label": "RealSense 2026 revenue, low end",
+      "value": 80,
+      "unit": "usd_m",
+      "kind": "stated",
+      "quote": "RealSense is expected to generate revenue of $80 million to $90 million in 2026, representing more than 50% growth over the prior year.",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f5",
+      "label": "RealSense 2026 revenue, high end",
+      "value": 90,
+      "unit": "usd_m",
+      "kind": "stated",
+      "quote": "RealSense is expected to generate revenue of $80 million to $90 million in 2026, representing more than 50% growth over the prior year.",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f6",
+      "label": "RealSense 2026 revenue growth",
+      "value": 50,
+      "unit": "percent",
+      "kind": "stated",
+      "quote": "RealSense is expected to generate revenue of $80 million to $90 million in 2026, representing more than 50% growth over the prior year.",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f7",
+      "label": "Implied price / 2026 revenue, high-end revenue",
+      "value": 5.6,
+      "unit": "multiple",
+      "kind": "computed",
+      "quote": "",
+      "fact": "",
+      "formula": "f1 / f5"
+     },
+     {
+      "id": "f8",
+      "label": "Implied price / 2026 revenue, low-end revenue",
+      "value": 6.25,
+      "unit": "multiple",
+      "kind": "computed",
+      "quote": "",
+      "fact": "",
+      "formula": "f1 / f4"
+     },
+     {
+      "id": "f9",
+      "label": "Cognex cash and cash equivalents as of 2026-07-05",
+      "value": 302.5,
+      "unit": "usd_m",
+      "kind": "fact",
+      "quote": "",
+      "fact": "cash_latest",
+      "formula": ""
+     }
+    ],
+    "not_disclosed": [
+     "Stated valuation multiple for the deal",
+     "RealSense EBITDA, operating income or margins",
+     "Cognex investments balance (only cash and equivalents available in our facts)",
+     "Enterprise value versus equity value split, debt or cash assumed",
+     "Expected synergies or EPS accretion"
+    ],
+    "banker_prompt": "Give me the one-paragraph version of Cognex's announced acquisition of RealSense: what RealSense does, the headline price, how it is paid and funded, and when it is expected to close.",
+    "follow_up": "How does the roughly 5.6x to 6.25x implied 2026 revenue multiple for RealSense compare with recent machine vision and robotic perception deals?"
+   },
+   "stop_reason": "end_turn"
+  },
+  {
+   "deal": "cgnx",
+   "workflow": "scale",
+   "status": "succeeded",
+   "output": {
+    "answer": "Cognex is paying approximately $500 million for RealSense, which equals about 50.3% of its FY2025 revenue of $994.4 million and about 165.3% of its $302.5 million cash and cash equivalents as of July 5, 2026. The release says the deal is funded entirely from existing cash and investments, so cash alone does not cover the price and the investments balance must make up the gap. That investments balance is not in the source pack, so we cannot size the full funding cushion. Beyond the headline price, Cognex also plans a $56.5 million three-year cash retention program and restricted stock units of approximately $50 million for RealSense employees.",
+    "figures": [
+     {
+      "id": "f1",
+      "label": "Headline purchase price",
+      "value": 500,
+      "unit": "usd_m",
+      "kind": "stated",
+      "quote": "Cognex will acquire RealSense for approximately $500 million",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f2",
+      "label": "Cognex FY2025 revenue",
+      "value": 994.4,
+      "unit": "usd_m",
+      "kind": "fact",
+      "quote": "",
+      "fact": "revenue_fy",
+      "formula": ""
+     },
+     {
+      "id": "f3",
+      "label": "Cognex cash and cash equivalents as of 2026-07-05",
+      "value": 302.5,
+      "unit": "usd_m",
+      "kind": "fact",
+      "quote": "",
+      "fact": "cash_latest",
+      "formula": ""
+     },
+     {
+      "id": "f4",
+      "label": "Price as % of FY2025 revenue",
+      "value": 50.3,
+      "unit": "percent",
+      "kind": "computed",
+      "quote": "",
+      "fact": "",
+      "formula": "f1 / f2 * 100"
+     },
+     {
+      "id": "f5",
+      "label": "Price as % of latest cash",
+      "value": 165.3,
+      "unit": "percent",
+      "kind": "computed",
+      "quote": "",
+      "fact": "",
+      "formula": "f1 / f3 * 100"
+     },
+     {
+      "id": "f6",
+      "label": "Cash retention program at target",
+      "value": 56.5,
+      "unit": "usd_m",
+      "kind": "stated",
+      "quote": "three-year $56.5 million cash retention program at target",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f7",
+      "label": "RSU grant value",
+      "value": 50,
+      "unit": "usd_m",
+      "kind": "stated",
+      "quote": "grant restricted stock units valued at approximately $50 million",
+      "fact": "",
+      "formula": ""
+     }
+    ],
+    "not_disclosed": [
+     "Cognex balance of short- and long-term investments (the release cites cash and investments as the funding source, but SOURCE B gives only cash and cash equivalents)"
+    ],
+    "banker_prompt": "How big is the RealSense acquisition for Cognex? Compare the roughly $500 million price with Cognex's FY2025 revenue and its cash on hand.",
+    "follow_up": "What does the $500 million price imply as a multiple of RealSense's expected 2026 revenue of $80 million to $90 million?"
+   },
+   "stop_reason": "end_turn"
+  },
+  {
+   "deal": "cgnx",
+   "workflow": "valuation",
+   "status": "succeeded",
+   "output": {
+    "answer": "The release states no multiple and gives no EBITDA or earnings for RealSense, so the only multiple it supports is price to sales. On the approximately $500 million purchase price against expected 2026 revenue of $80 million to $90 million, Cognex is paying about 5.6x to 6.25x estimated 2026 revenue. That multiple excludes the three-year $56.5 million cash retention program and roughly $50 million of RSUs. It is also based on headline price, not a disclosed enterprise value, and the revenue range is presumably before the Facial Authentication spin-out, though the release does not say so.",
+    "figures": [
+     {
+      "id": "f1",
+      "label": "Purchase price",
+      "value": 500,
+      "unit": "usd_m",
+      "kind": "stated",
+      "quote": "Cognex will acquire RealSense for approximately $500 million",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f2",
+      "label": "RealSense expected 2026 revenue, low end",
+      "value": 80,
+      "unit": "usd_m",
+      "kind": "stated",
+      "quote": "RealSense is expected to generate revenue of $80 million to $90 million in 2026",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f3",
+      "label": "RealSense expected 2026 revenue, high end",
+      "value": 90,
+      "unit": "usd_m",
+      "kind": "stated",
+      "quote": "RealSense is expected to generate revenue of $80 million to $90 million in 2026",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f4",
+      "label": "Price / 2026E revenue, high-end revenue",
+      "value": 5.6,
+      "unit": "multiple",
+      "kind": "computed",
+      "quote": "",
+      "fact": "",
+      "formula": "f1 / f3"
+     },
+     {
+      "id": "f5",
+      "label": "Price / 2026E revenue, low-end revenue",
+      "value": 6.25,
+      "unit": "multiple",
+      "kind": "computed",
+      "quote": "",
+      "fact": "",
+      "formula": "f1 / f2"
+     },
+     {
+      "id": "f6",
+      "label": "Cash retention program",
+      "value": 56.5,
+      "unit": "usd_m",
+      "kind": "stated",
+      "quote": "a three-year $56.5 million cash retention program at target for RealSense employees",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f7",
+      "label": "RSU grant value",
+      "value": 50,
+      "unit": "usd_m",
+      "kind": "stated",
+      "quote": "grant restricted stock units valued at approximately $50 million",
+      "fact": "",
+      "formula": ""
+     }
+    ],
+    "not_disclosed": [
+     "Any valuation multiple stated by Cognex",
+     "RealSense EBITDA, adjusted EBITDA or earnings",
+     "Enterprise value versus equity value basis (debt and cash of RealSense)",
+     "Whether the 2026 revenue estimate excludes the Facial Authentication product line being spun out"
+    ],
+    "banker_prompt": "What multiple is Cognex paying for RealSense, and on what earnings or sales figure?",
+    "follow_up": "How large is the $500 million price relative to Cognex's cash on hand and 2025 revenue, given the deal is funded entirely from existing cash and investments?"
+   },
+   "stop_reason": "end_turn"
+  },
+  {
+   "deal": "cgnx",
+   "workflow": "call_prep",
+   "status": "succeeded",
+   "output": {
+    "answer": "Cognex is framing RealSense as a diversification move, buying into a robotic perception market it sizes at $600 million today, growing more than 25% a year to approximately $1.6 billion by 2030, with RealSense itself expected to post $80 million to $90 million of 2026 revenue. At approximately $500 million in cash, that is about 5.6x to 6.3x the 2026 revenue guide; RealSense's profitability and EBITDA were not disclosed. Cognex says the deal is funded from cash and investments, but its cash and equivalents were $302.5 million at July 5, 2026, and our sources do not give the investments balance. The question for a peer CFO: with Cognex now paying roughly 6x revenue for 3D depth perception, do you build, partner or buy your way into robotic perception for AMRs and humanoids, and what would you pay?",
+    "figures": [
+     {
+      "id": "f1",
+      "label": "Purchase price",
+      "value": 500,
+      "unit": "usd_m",
+      "kind": "stated",
+      "quote": "Cognex will acquire RealSense for approximately $500 million",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f2",
+      "label": "Robotic perception market size today",
+      "value": 600,
+      "unit": "usd_m",
+      "kind": "stated",
+      "quote": "a robotic perception market estimated at $600 million today",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f3",
+      "label": "Market annual growth",
+      "value": 25,
+      "unit": "percent",
+      "kind": "stated",
+      "quote": "expected to grow more than 25% annually",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f4",
+      "label": "Market size by 2030",
+      "value": 1600,
+      "unit": "usd_m",
+      "kind": "stated",
+      "quote": "approximately $1.6 billion by 2030",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f5",
+      "label": "RealSense 2026 revenue, low end",
+      "value": 80,
+      "unit": "usd_m",
+      "kind": "stated",
+      "quote": "RealSense is expected to generate revenue of $80 million to $90 million in 2026",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f6",
+      "label": "RealSense 2026 revenue, high end",
+      "value": 90,
+      "unit": "usd_m",
+      "kind": "stated",
+      "quote": "RealSense is expected to generate revenue of $80 million to $90 million in 2026",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f7",
+      "label": "Price / 2026 revenue, high-end revenue",
+      "value": 5.6,
+      "unit": "multiple",
+      "kind": "computed",
+      "quote": "",
+      "fact": "",
+      "formula": "f1 / f6"
+     },
+     {
+      "id": "f8",
+      "label": "Price / 2026 revenue, low-end revenue",
+      "value": 6.3,
+      "unit": "multiple",
+      "kind": "computed",
+      "quote": "",
+      "fact": "",
+      "formula": "f1 / f5"
+     },
+     {
+      "id": "f9",
+      "label": "Cognex cash and cash equivalents",
+      "value": 302.5,
+      "unit": "usd_m",
+      "kind": "fact",
+      "quote": "",
+      "fact": "cash_latest",
+      "formula": ""
+     }
+    ],
+    "not_disclosed": [
+     "RealSense EBITDA or profitability",
+     "Cognex investments balance used to fund the deal",
+     "Expected EPS accretion or synergies"
+    ],
+    "banker_prompt": "I cover machine vision names. What does Cognex's ~$500 million acquisition of RealSense tell me, and what should I ask a peer's CFO?",
+    "follow_up": "How does the $56.5 million retention program and roughly $50 million of RSUs change the effective price Cognex is paying for RealSense?"
+   },
+   "stop_reason": "end_turn"
+  },
+  {
+   "deal": "cnm",
+   "workflow": "snapshot",
+   "status": "succeeded",
+   "output": {
+    "answer": "Core & Main (CNM) has agreed to buy Harrington Process Solutions, a Chino, California-based distributor of specialty flow control products and services for industrial and process applications, from Bain Capital. Harrington has 90 locations and about 1,100 associates, and it expects roughly $1.0 billion of calendar 2026 revenue at an approximately 13% Adjusted EBITDA margin. The headline price is $2.05 billion in cash, which the company puts at about 10.7x Harrington's forecast calendar 2026 Adjusted EBITDA including $60 million of run-rate synergies. Funding is cash on hand plus an incremental $1.25 billion term loan and a $750 million CD&R convertible preferred carrying a 7% dividend, with pro forma net leverage of about 3.3x excluding synergies; the release does not say how much cash on hand will be used, and closing is expected in the first quarter of 2027, subject to HSR clearance.",
+    "figures": [
+     {
+      "id": "f1",
+      "label": "Harrington locations",
+      "value": 90,
+      "unit": "count",
+      "kind": "stated",
+      "quote": "90 locations and approximately 1,100 associates",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f2",
+      "label": "Harrington associates",
+      "value": 1100,
+      "unit": "count",
+      "kind": "stated",
+      "quote": "90 locations and approximately 1,100 associates",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f3",
+      "label": "Harrington CY2026 expected revenue",
+      "value": 1000,
+      "unit": "usd_m",
+      "kind": "stated",
+      "quote": "approximately $1.0 billion in calendar year 2026 revenue",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f4",
+      "label": "Harrington Adjusted EBITDA margin",
+      "value": 13,
+      "unit": "percent",
+      "kind": "stated",
+      "quote": "Adjusted EBITDA margin of approximately 13%",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f5",
+      "label": "Purchase price (cash)",
+      "value": 2050,
+      "unit": "usd_m",
+      "kind": "stated",
+      "quote": "for $2.05 billion in cash",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f6",
+      "label": "Purchase multiple incl. synergies",
+      "value": 10.7,
+      "unit": "multiple",
+      "kind": "stated",
+      "quote": "purchase price represents approximately 10.7x Harrington’s forecasted calendar year 2026 Adjusted EBITDA, including $60 million of annual run-rate EBITDA synergies",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f7",
+      "label": "Run-rate EBITDA synergies",
+      "value": 60,
+      "unit": "usd_m",
+      "kind": "stated",
+      "quote": "including $60 million of annual run-rate EBITDA synergies",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f8",
+      "label": "Incremental term loan",
+      "value": 1250,
+      "unit": "usd_m",
+      "kind": "stated",
+      "quote": "incremental $1.25 billion term loan",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f9",
+      "label": "CD&R convertible preferred",
+      "value": 750,
+      "unit": "usd_m",
+      "kind": "stated",
+      "quote": "$750 million investment by CD&R in the form of convertible preferred equity",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f10",
+      "label": "Preferred dividend rate",
+      "value": 7,
+      "unit": "percent",
+      "kind": "stated",
+      "quote": "a 7% annual preferred dividend",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f11",
+      "label": "Pro forma net leverage at close",
+      "value": 3.3,
+      "unit": "multiple",
+      "kind": "stated",
+      "quote": "total pro forma net debt leverage of approximately 3.3x, excluding synergies, at close",
+      "fact": "",
+      "formula": ""
+     }
+    ],
+    "not_disclosed": [
+     "Amount of cash on hand used to fund the purchase",
+     "Harrington standalone Adjusted EBITDA in dollars (only an approximate margin is given)"
+    ],
+    "banker_prompt": "Give me the one-paragraph version of Core & Main's announced acquisition of Harrington Process Solutions: what Harrington does, the headline price, how it is paid and funded, and when it is expected to close.",
+    "follow_up": "What are the key terms of CD&R's $750 million convertible preferred, including the conversion price, premium and lock-up, and how much dilution could it mean for CNM shareholders?"
+   },
+   "stop_reason": "end_turn"
+  },
+  {
+   "deal": "cnm",
+   "workflow": "scale",
+   "status": "succeeded",
+   "output": {
+    "answer": "Core & Main is paying $2.05 billion for Harrington, which is about 26.8% of its latest fiscal-year revenue of $7,647 million. The price is about 657.1% of its latest reported cash balance of $312 million, so the deal is far larger than cash on hand. That gap is why it is funded mainly with an incremental $1.25 billion term loan and a $750 million convertible preferred investment from CD&R. SOURCE B does not give Core & Main's market capitalization or equity value, so the deal cannot be sized against the buyer's equity.",
+    "figures": [
+     {
+      "id": "f1",
+      "label": "Headline purchase price",
+      "value": 2050,
+      "unit": "usd_m",
+      "kind": "stated",
+      "quote": "Core & Main will acquire Harrington for $2.05 billion",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f2",
+      "label": "Buyer revenue, latest fiscal year",
+      "value": 7647,
+      "unit": "usd_m",
+      "kind": "fact",
+      "quote": "",
+      "fact": "revenue_fy",
+      "formula": ""
+     },
+     {
+      "id": "f3",
+      "label": "Buyer cash and equivalents, latest balance sheet",
+      "value": 312,
+      "unit": "usd_m",
+      "kind": "fact",
+      "quote": "",
+      "fact": "cash_latest",
+      "formula": ""
+     },
+     {
+      "id": "f4",
+      "label": "Price as % of buyer FY revenue",
+      "value": 26.8,
+      "unit": "percent",
+      "kind": "computed",
+      "quote": "",
+      "fact": "",
+      "formula": "f1 / f2 * 100"
+     },
+     {
+      "id": "f5",
+      "label": "Price as % of buyer cash",
+      "value": 657.1,
+      "unit": "percent",
+      "kind": "computed",
+      "quote": "",
+      "fact": "",
+      "formula": "f1 / f3 * 100"
+     },
+     {
+      "id": "f6",
+      "label": "Incremental term loan",
+      "value": 1250,
+      "unit": "usd_m",
+      "kind": "stated",
+      "quote": "supported by an incremental $1.25 billion term loan",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f7",
+      "label": "CD&R convertible preferred investment",
+      "value": 750,
+      "unit": "usd_m",
+      "kind": "stated",
+      "quote": "$750 million convertible preferred equity investment from CD&R",
+      "fact": "",
+      "formula": ""
+     }
+    ],
+    "not_disclosed": [
+     "Core & Main market capitalization or equity value (not in SOURCE B)"
+    ],
+    "banker_prompt": "How big is the Harrington Process Solutions acquisition for Core & Main? Compare the $2.05 billion price with CNM's latest fiscal-year revenue and cash on hand.",
+    "follow_up": "How does the 10.7x synergized EBITDA multiple and the roughly 3.3x pro forma net leverage at close compare with Core & Main's current debt load?"
+   },
+   "stop_reason": "end_turn"
+  },
+  {
+   "deal": "cnm",
+   "workflow": "valuation",
+   "status": "succeeded",
+   "output": {
+    "answer": "Core & Main is paying $2.05 billion in cash for Harrington, which the release pegs at approximately 10.7x Harrington's forecasted calendar year 2026 Adjusted EBITDA, including $60 million of annual run-rate EBITDA synergies expected by the end of year three. The release does not give a dollar figure for Harrington's standalone EBITDA. It does give roughly $1.0 billion of 2026 revenue at an approximately 13% Adjusted EBITDA margin, which implies about $130 million of Adjusted EBITDA. On that basis the price is roughly 15.8x pre-synergy calendar year 2026 Adjusted EBITDA and about 2.05x calendar year 2026 revenue. Both the derived multiples rest on the release's approximate figures and on the headline price before purchase price adjustments.",
+    "figures": [
+     {
+      "id": "f1",
+      "label": "Purchase price (cash)",
+      "value": 2050,
+      "unit": "usd_m",
+      "kind": "stated",
+      "quote": "Core & Main will acquire Harrington for $2.05 billion, subject to customary purchase price adjustments",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f2",
+      "label": "Stated multiple of CY2026 Adjusted EBITDA incl. synergies",
+      "value": 10.7,
+      "unit": "multiple",
+      "kind": "stated",
+      "quote": "purchase price represents approximately 10.7x Harrington’s forecasted calendar year 2026 Adjusted EBITDA, including $60 million of annual run-rate EBITDA synergies",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f3",
+      "label": "Annual run-rate EBITDA synergies",
+      "value": 60,
+      "unit": "usd_m",
+      "kind": "stated",
+      "quote": "purchase price represents approximately 10.7x Harrington’s forecasted calendar year 2026 Adjusted EBITDA, including $60 million of annual run-rate EBITDA synergies",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f4",
+      "label": "Harrington CY2026 expected revenue",
+      "value": 1000,
+      "unit": "usd_m",
+      "kind": "stated",
+      "quote": "Harrington is expected to generate approximately $1.0 billion in calendar year 2026 revenue with an",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f5",
+      "label": "Harrington CY2026 Adjusted EBITDA margin",
+      "value": 13,
+      "unit": "percent",
+      "kind": "stated",
+      "quote": "Adjusted EBITDA margin of approximately 13%.",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f6",
+      "label": "Implied Harrington CY2026 Adjusted EBITDA (pre-synergy)",
+      "value": 130,
+      "unit": "usd_m",
+      "kind": "computed",
+      "quote": "",
+      "fact": "",
+      "formula": "f4 * f5 / 100"
+     },
+     {
+      "id": "f7",
+      "label": "Implied price / pre-synergy CY2026 Adjusted EBITDA",
+      "value": 15.8,
+      "unit": "multiple",
+      "kind": "computed",
+      "quote": "",
+      "fact": "",
+      "formula": "f1 / f6"
+     },
+     {
+      "id": "f8",
+      "label": "Implied price / CY2026 revenue",
+      "value": 2.05,
+      "unit": "multiple",
+      "kind": "computed",
+      "quote": "",
+      "fact": "",
+      "formula": "f1 / f4"
+     }
+    ],
+    "not_disclosed": [
+     "Harrington standalone CY2026 Adjusted EBITDA in dollars (only revenue and approximate margin are given)",
+     "Harrington net debt or enterprise value bridge beyond the $2.05 billion cash price",
+     "Any tax benefits or other adjustments to the purchase price"
+    ],
+    "banker_prompt": "What multiple is Core & Main paying for Harrington Process Solutions, and on what earnings or sales figure?",
+    "follow_up": "How is Core & Main financing the $2.05 billion price, and what pro forma net leverage does it expect at close?"
+   },
+   "stop_reason": "end_turn"
+  },
+  {
+   "deal": "cnm",
+   "workflow": "call_prep",
+   "status": "succeeded",
+   "output": {
+    "answer": "Core & Main is paying $2.05 billion in cash for Harrington Process Solutions and frames it as a push from water infrastructure outside the facility into specialty flow control inside it. Management says the deal expands its U.S. addressable market by approximately 50% to $60 billion and adds recurring MRO demand, which drives approximately 70% of Harrington's business. The price is approximately 10.7x Harrington's 2026 Adjusted EBITDA including $60 million of run-rate synergies, with pro forma net leverage of approximately 3.3x at close. The question for a peer CFO: with Core & Main now chasing in-plant, MRO-heavy flow control and process customers, do you see that adjacency as a threat to your accounts or as a signal to pursue your own move inside the facility, and would you take on similar leverage to do it?",
+    "figures": [
+     {
+      "id": "f1",
+      "label": "Purchase price",
+      "value": 2050,
+      "unit": "usd_m",
+      "kind": "stated",
+      "quote": "Under the terms of the agreement, Core & Main will acquire Harrington for $2.05 billion, subject to customary purchase price adjustments.",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f2",
+      "label": "Addressable market expansion",
+      "value": 50,
+      "unit": "percent",
+      "kind": "stated",
+      "quote": "Expand Core & Main’s U.S. addressable market by approximately 50% to $60 billion",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f3",
+      "label": "Pro forma U.S. addressable market",
+      "value": 60000,
+      "unit": "usd_m",
+      "kind": "stated",
+      "quote": "Expand Core & Main’s U.S. addressable market by approximately 50% to $60 billion",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f4",
+      "label": "MRO share of Harrington demand",
+      "value": 70,
+      "unit": "percent",
+      "kind": "stated",
+      "quote": "MRO activity drives approximately 70% of overall demand",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f5",
+      "label": "Purchase multiple of CY2026 Adjusted EBITDA incl. synergies",
+      "value": 10.7,
+      "unit": "multiple",
+      "kind": "stated",
+      "quote": "purchase price represents approximately 10.7x Harrington’s forecasted calendar year 2026 Adjusted EBITDA, including $60 million of annual run-rate EBITDA synergies.",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f6",
+      "label": "Annual run-rate EBITDA synergies",
+      "value": 60,
+      "unit": "usd_m",
+      "kind": "stated",
+      "quote": "purchase price represents approximately 10.7x Harrington’s forecasted calendar year 2026 Adjusted EBITDA, including $60 million of annual run-rate EBITDA synergies.",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f7",
+      "label": "Pro forma net leverage at close",
+      "value": 3.3,
+      "unit": "multiple",
+      "kind": "stated",
+      "quote": "Core & Main expects total pro forma net debt leverage of approximately 3.3x, excluding synergies, at close.",
+      "fact": "",
+      "formula": ""
+     }
+    ],
+    "not_disclosed": [],
+    "banker_prompt": "I cover infrastructure distribution names. What does Core & Main's $2.05 billion acquisition of Harrington Process Solutions tell me, and what should I ask a peer's CFO?",
+    "follow_up": "How does the CD&R convertible preferred and the new term loan change Core & Main's capacity for further bolt-on acquisitions over the next two years?"
+   },
+   "stop_reason": "end_turn"
+  },
+  {
+   "deal": "cr",
+   "workflow": "snapshot",
+   "status": "succeeded",
+   "output": {
+    "answer": "Crane Company has agreed to buy the U.S. pump business of First Reserve-backed Trillium Flow Technologies, which makes highly engineered pumps under the Floway, Wemco, Roto-Jet and WSP brands. The business mainly serves U.S. municipal water and wastewater markets, and its large installed base drives recurring service, repair and replacement demand. Crane is paying approximately $240 million, which the release puts at about 14.6x estimated 2026 adjusted EBITDA, for a business that expects full-year revenue of approximately $115 million, or roughly 2.1x revenue on our math. The release does not say whether Crane is paying in cash or stock or how it will fund the deal; for context, Crane had $350.4 million of cash at June 30, 2026. Closing is expected in the fourth quarter, subject to customary conditions including regulatory approvals.",
+    "figures": [
+     {
+      "id": "f1",
+      "label": "Headline purchase price",
+      "value": 240,
+      "unit": "usd_m",
+      "kind": "stated",
+      "quote": "for approximately $240 million, representing a multiple of approximately 14.6x estimated 2026 adjusted EBITDA",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f2",
+      "label": "Multiple of estimated 2026 adjusted EBITDA",
+      "value": 14.6,
+      "unit": "multiple",
+      "kind": "stated",
+      "quote": "representing a multiple of approximately 14.6x estimated 2026 adjusted EBITDA",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f3",
+      "label": "Target expected full-year revenue",
+      "value": 115,
+      "unit": "usd_m",
+      "kind": "stated",
+      "quote": "The acquired business expects full year revenue of approximately $115 million.",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f4",
+      "label": "Implied price to revenue",
+      "value": 2.1,
+      "unit": "multiple",
+      "kind": "computed",
+      "quote": "",
+      "fact": "",
+      "formula": "f1 / f3"
+     },
+     {
+      "id": "f5",
+      "label": "Crane cash and cash equivalents at June 30, 2026",
+      "value": 350.4,
+      "unit": "usd_m",
+      "kind": "fact",
+      "quote": "",
+      "fact": "cash_latest",
+      "formula": ""
+     }
+    ],
+    "not_disclosed": [
+     "Form of payment (cash, stock or mix)",
+     "Funding source for the purchase price"
+    ],
+    "banker_prompt": "Give me the one-paragraph version of Crane Company's announced deal to buy Trillium Flow Technologies' U.S. pump business: who they are buying, what it does, the headline price, how it is paid and funded, and when it is expected to close.",
+    "follow_up": "How does the roughly $240 million price compare with Crane's cash and long-term debt at June 30, 2026, and what does that suggest about Crane's capacity to fund the deal?"
+   },
+   "stop_reason": "end_turn"
+  },
+  {
+   "deal": "cr",
+   "workflow": "scale",
+   "status": "succeeded",
+   "output": {
+    "answer": "Crane Company's roughly $240 million purchase of Trillium Flow Technologies' U.S. pump business is a bolt-on for the buyer. The price equals about 10.4% of Crane's fiscal 2025 revenue of $2,305.0 million and about 68.5% of its $350.4 million cash balance at June 30, 2026, so cash on hand could in principle cover it. The release does not say how the deal will be funded. It values the business at about 14.6x estimated 2026 adjusted EBITDA, and the target expects full-year revenue of about $115 million.",
+    "figures": [
+     {
+      "id": "f1",
+      "label": "Headline purchase price",
+      "value": 240,
+      "unit": "usd_m",
+      "kind": "stated",
+      "quote": "for approximately $240 million",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f2",
+      "label": "Crane revenue, FY2025",
+      "value": 2305.0,
+      "unit": "usd_m",
+      "kind": "fact",
+      "quote": "",
+      "fact": "revenue_fy",
+      "formula": ""
+     },
+     {
+      "id": "f3",
+      "label": "Crane cash and cash equivalents, 2026-06-30",
+      "value": 350.4,
+      "unit": "usd_m",
+      "kind": "fact",
+      "quote": "",
+      "fact": "cash_latest",
+      "formula": ""
+     },
+     {
+      "id": "f4",
+      "label": "Price as % of Crane FY revenue",
+      "value": 10.4,
+      "unit": "percent",
+      "kind": "computed",
+      "quote": "",
+      "fact": "",
+      "formula": "f1 / f2 * 100"
+     },
+     {
+      "id": "f5",
+      "label": "Price as % of Crane cash",
+      "value": 68.5,
+      "unit": "percent",
+      "kind": "computed",
+      "quote": "",
+      "fact": "",
+      "formula": "f1 / f3 * 100"
+     },
+     {
+      "id": "f6",
+      "label": "EV / estimated 2026 adjusted EBITDA",
+      "value": 14.6,
+      "unit": "multiple",
+      "kind": "stated",
+      "quote": "representing a multiple of approximately 14.6x estimated 2026 adjusted EBITDA",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f7",
+      "label": "Target expected full-year revenue",
+      "value": 115,
+      "unit": "usd_m",
+      "kind": "stated",
+      "quote": "The acquired business expects full year revenue of approximately $115 million.",
+      "fact": "",
+      "formula": ""
+     }
+    ],
+    "not_disclosed": [
+     "Financing structure for the deal (cash on hand, debt or other)"
+    ],
+    "banker_prompt": "How big is the Trillium Flow Technologies U.S. pump acquisition for Crane Company? Compare the $240 million price with Crane's revenue and cash on hand.",
+    "follow_up": "How does the 14.6x EBITDA multiple and the target's roughly $115 million of revenue compare with Crane's own operating margin and the Process Flow Technologies segment?"
+   },
+   "stop_reason": "end_turn"
+  },
+  {
+   "deal": "cr",
+   "workflow": "valuation",
+   "status": "succeeded",
+   "output": {
+    "answer": "Crane is paying approximately $240 million for Trillium's U.S. pump business, which the release puts at approximately 14.6x estimated 2026 adjusted EBITDA. The release does not give the EBITDA dollar amount. It says the business expects full year revenue of approximately $115 million, which implies roughly 2.1x revenue on our math. The release does not say whether $240 million is an enterprise value or how the deal will be financed.",
+    "figures": [
+     {
+      "id": "f1",
+      "label": "Purchase price",
+      "value": 240,
+      "unit": "usd_m",
+      "kind": "stated",
+      "quote": "for approximately $240 million, representing a multiple of approximately 14.6x estimated 2026 adjusted EBITDA",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f2",
+      "label": "Stated EBITDA multiple (estimated 2026 adjusted EBITDA)",
+      "value": 14.6,
+      "unit": "multiple",
+      "kind": "stated",
+      "quote": "for approximately $240 million, representing a multiple of approximately 14.6x estimated 2026 adjusted EBITDA",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f3",
+      "label": "Target expected full year revenue",
+      "value": 115,
+      "unit": "usd_m",
+      "kind": "stated",
+      "quote": "The acquired business expects full year revenue of approximately $115 million.",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f4",
+      "label": "Implied price / expected full year revenue",
+      "value": 2.1,
+      "unit": "multiple",
+      "kind": "computed",
+      "quote": "",
+      "fact": "",
+      "formula": "f1 / f3"
+     }
+    ],
+    "not_disclosed": [
+     "Dollar amount of the target's estimated 2026 adjusted EBITDA",
+     "Whether the $240 million is enterprise value or equity value, and any debt, cash or working capital adjustments",
+     "Financing structure for the purchase"
+    ],
+    "banker_prompt": "What multiple is Crane Company paying for Trillium Flow Technologies' U.S. water pump business, and on what earnings or sales figure?",
+    "follow_up": "How large is the $240 million Trillium pump deal relative to Crane's own revenue, cash and long-term debt?"
+   },
+   "stop_reason": "end_turn"
+  },
+  {
+   "deal": "cr",
+   "workflow": "call_prep",
+   "status": "succeeded",
+   "output": {
+    "answer": "Crane is paying approximately $240 million, about 14.6x estimated 2026 adjusted EBITDA and roughly 2.1x expected full year revenue of $115 million, for Trillium's U.S. pump business (Floway, Wemco, Roto-Jet, WSP). Crane says the deal enhances the quality, durability and growth profile of Process Flow Technologies, increases exposure to resilient municipal water and wastewater markets, and brings a large installed base that generates recurring aftermarket demand. The question for a peer CFO: with a strategic paying 14.6x for installed-base, aftermarket-heavy municipal water pump assets, how much of your own flow portfolio is service and replacement driven, and would you buy or sell comparable assets at that multiple? The release does not disclose financing, expected synergies, accretion, the target's margin or the aftermarket share of its revenue.",
+    "figures": [
+     {
+      "id": "f1",
+      "label": "Purchase price",
+      "value": 240,
+      "unit": "usd_m",
+      "kind": "stated",
+      "quote": "for approximately $240 million, representing a multiple of approximately 14.6x estimated 2026 adjusted EBITDA",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f2",
+      "label": "EV / estimated 2026 adjusted EBITDA",
+      "value": 14.6,
+      "unit": "multiple",
+      "kind": "stated",
+      "quote": "representing a multiple of approximately 14.6x estimated 2026 adjusted EBITDA",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f3",
+      "label": "Target expected full year revenue",
+      "value": 115,
+      "unit": "usd_m",
+      "kind": "stated",
+      "quote": "The acquired business expects full year revenue of approximately $115 million.",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f4",
+      "label": "Implied price / expected revenue",
+      "value": 2.1,
+      "unit": "multiple",
+      "kind": "computed",
+      "quote": "",
+      "fact": "",
+      "formula": "f1 / f3"
+     }
+    ],
+    "not_disclosed": [
+     "Financing structure for the acquisition",
+     "Expected cost or revenue synergies",
+     "EPS accretion or dilution",
+     "Target's adjusted EBITDA in dollars and margin (only the multiple is stated)",
+     "Aftermarket or recurring share of target revenue"
+    ],
+    "banker_prompt": "I cover flow control names. What does Crane's roughly $240 million acquisition of Trillium Flow Technologies' U.S. water pump business tell me, and what should I ask a peer's CFO?",
+    "follow_up": "How does 14.6x compare with recent municipal water and wastewater pump deals, and what does that imply for valuing peers with large installed bases?"
+   },
+   "stop_reason": "end_turn"
+  },
+  {
+   "deal": "dsgr",
+   "workflow": "snapshot",
+   "status": "succeeded",
+   "output": {
+    "answer": "Distribution Solutions Group has signed a definitive agreement to acquire GradeEight Holdings, the parent of Winzer, an MRO distributor with a network of more than 270 franchisees serving approximately 12,000 customers across over 65,000 SKUs, and of FastServ Supply, a retail chain with eight locations in Texas and Arkansas. GradeEight generates approximately $110 million in annual sales, about 5.6% of DSG's $1,980.0 million FY2025 revenue, and DSG expects the deal to be accretive to its Adjusted EBITDA margins. The release does not disclose a purchase price, the form of consideration, a valuation multiple, or GradeEight's EBITDA. The deal will be funded from DSG's existing cash, which was $66.9 million at June 30, 2026, and from availability under its amended credit agreement, and it is expected to close in the fourth quarter of 2026, subject to customary conditions.",
+    "figures": [
+     {
+      "id": "f1",
+      "label": "Winzer franchisees",
+      "value": 270,
+      "unit": "count",
+      "kind": "stated",
+      "quote": "network of more than 270 franchisees",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f2",
+      "label": "Customers served",
+      "value": 12000,
+      "unit": "count",
+      "kind": "stated",
+      "quote": "serving approximately 12,000 customers",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f3",
+      "label": "SKUs",
+      "value": 65000,
+      "unit": "count",
+      "kind": "stated",
+      "quote": "a product portfolio of over 65,000 SKUs",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f4",
+      "label": "FastServ Supply locations",
+      "value": 8,
+      "unit": "count",
+      "kind": "stated",
+      "quote": "a brick-and-mortar retail chain with eight locations across Texas and Arkansas",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f5",
+      "label": "GradeEight annual sales",
+      "value": 110,
+      "unit": "usd_m",
+      "kind": "stated",
+      "quote": "GradeEight Holdings generates approximately $110 million in annual sales",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f6",
+      "label": "DSG FY2025 revenue",
+      "value": 1980.0,
+      "unit": "usd_m",
+      "kind": "fact",
+      "quote": "",
+      "fact": "revenue_fy",
+      "formula": ""
+     },
+     {
+      "id": "f7",
+      "label": "Target sales as % of DSG revenue",
+      "value": 5.6,
+      "unit": "percent",
+      "kind": "computed",
+      "quote": "",
+      "fact": "",
+      "formula": "f5 / f6 * 100"
+     },
+     {
+      "id": "f8",
+      "label": "DSG cash at June 30, 2026",
+      "value": 66.9,
+      "unit": "usd_m",
+      "kind": "fact",
+      "quote": "",
+      "fact": "cash_latest",
+      "formula": ""
+     }
+    ],
+    "not_disclosed": [
+     "Purchase price / headline consideration",
+     "Form of consideration (cash vs. stock) not explicitly stated",
+     "Valuation multiple (EV/Sales or EV/EBITDA)",
+     "GradeEight EBITDA or profitability",
+     "Amount drawn under the amended credit agreement"
+    ],
+    "banker_prompt": "Give me the one-paragraph version of Distribution Solutions Group's announced acquisition of GradeEight Holdings (Winzer and FastServ Supply): what GradeEight does, the headline price, how it is paid and funded, and when it is expected to close.",
+    "follow_up": "How would funding this deal on the revolver affect DSG's leverage, given $693.7 million of long-term debt at June 30, 2026?"
+   },
+   "stop_reason": "end_turn"
+  },
+  {
+   "deal": "dsgr",
+   "workflow": "scale",
+   "status": "succeeded",
+   "output": {
+    "answer": "DSG's release does not disclose a purchase price for GradeEight, so we cannot compute price as a share of DSG's revenue or cash on hand. The only size marker is GradeEight's approximately $110 million in annual sales, which is about 5.6% of DSG's latest fiscal-year revenue of $1,980.0 million. That points to a bolt-on rather than a transformational deal. DSG says it will fund the deal from existing cash, which was $66.9 million at the latest balance sheet, plus availability under its amended credit agreement, so the price may exceed cash on hand, but the sources do not confirm that.",
+    "figures": [
+     {
+      "id": "f1",
+      "label": "GradeEight approximate annual sales",
+      "value": 110,
+      "unit": "usd_m",
+      "kind": "stated",
+      "quote": "GradeEight Holdings generates approximately $110 million in annual sales",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f2",
+      "label": "DSG revenue, FY2025",
+      "value": 1980.0,
+      "unit": "usd_m",
+      "kind": "fact",
+      "quote": "",
+      "fact": "revenue_fy",
+      "formula": ""
+     },
+     {
+      "id": "f3",
+      "label": "Target sales as % of DSG revenue",
+      "value": 5.6,
+      "unit": "percent",
+      "kind": "computed",
+      "quote": "",
+      "fact": "",
+      "formula": "f1 / f2 * 100"
+     },
+     {
+      "id": "f4",
+      "label": "DSG cash and cash equivalents, 2026-06-30",
+      "value": 66.9,
+      "unit": "usd_m",
+      "kind": "fact",
+      "quote": "",
+      "fact": "cash_latest",
+      "formula": ""
+     }
+    ],
+    "not_disclosed": [
+     "Headline purchase price / enterprise value",
+     "Purchase price as % of DSG FY2025 revenue",
+     "Purchase price as % of DSG cash on hand",
+     "Amount to be drawn under the amended credit agreement",
+     "GradeEight EBITDA or margins"
+    ],
+    "banker_prompt": "How big is the GradeEight (Winzer and FastServ Supply) acquisition for Distribution Solutions Group? Compare the price with DSG's revenue and cash on hand.",
+    "follow_up": "Given DSG's $693.7 million of long-term debt at June 30, 2026, how much headroom does the amended credit agreement leave to fund this deal and further bolt-ons?"
+   },
+   "stop_reason": "end_turn"
+  },
+  {
+   "deal": "dsgr",
+   "workflow": "valuation",
+   "status": "succeeded",
+   "output": {
+    "answer": "The release does not support a valuation multiple because DSG does not disclose a purchase price or any target EBITDA. The only earnings or sales basis given is GradeEight's approximately $110 million in annual sales, with no stated period. The release also says the deal is expected to be accretive to DSG's Adjusted EBITDA margins. For scale, that sales figure is about 5.6% of DSG's $1,980 million fiscal 2025 revenue, and the deal will be funded from existing cash and availability under DSG's amended credit agreement.",
+    "figures": [
+     {
+      "id": "f1",
+      "label": "GradeEight approximate annual sales",
+      "value": 110,
+      "unit": "usd_m",
+      "kind": "stated",
+      "quote": "GradeEight Holdings generates approximately $110 million in annual sales",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f2",
+      "label": "DSG revenue FY2025",
+      "value": 1980,
+      "unit": "usd_m",
+      "kind": "fact",
+      "quote": "",
+      "fact": "revenue_fy",
+      "formula": ""
+     },
+     {
+      "id": "f3",
+      "label": "Target sales as % of DSG FY2025 revenue",
+      "value": 5.6,
+      "unit": "percent",
+      "kind": "computed",
+      "quote": "",
+      "fact": "",
+      "formula": "f1 / f2 * 100"
+     }
+    ],
+    "not_disclosed": [
+     "Purchase price / enterprise value",
+     "GradeEight EBITDA or adjusted EBITDA",
+     "Stated transaction multiple (EV/Sales or EV/EBITDA)",
+     "Period basis for the approximately $110 million annual sales figure"
+    ],
+    "banker_prompt": "What multiple is Distribution Solutions Group paying for GradeEight Holdings (Winzer and FastServ Supply), and on what earnings or sales figure?",
+    "follow_up": "How much cash and revolver capacity does DSG have to fund the GradeEight deal, and what does its balance sheet leverage look like going in?"
+   },
+   "stop_reason": "end_turn"
+  },
+  {
+   "deal": "dsgr",
+   "workflow": "call_prep",
+   "status": "succeeded",
+   "output": {
+    "answer": "DSG is positioning GradeEight as a bolt-on that widens its Lawson-led MRO platform, adding Winzer's network of more than 270 franchisees plus FastServ's storefronts in Texas and Arkansas for broader customer reach and geographic coverage. The target brings about $110 million in annual sales, roughly 5.6% of DSG's $1.98 billion FY2025 revenue, and DSG expects it to be accretive to Adjusted EBITDA margins. The release does not disclose the purchase price, valuation multiple or GradeEight's EBITDA, so the deal economics cannot be benchmarked yet. The question for a peer CFO: with DSG buying a franchisee-led MRO channel, do you see franchise or independent-agent distribution as a margin-accretive way to add C-parts reach versus building a direct sales force, and would you pay up for one?",
+    "figures": [
+     {
+      "id": "f1",
+      "label": "Winzer franchisee network",
+      "value": 270,
+      "unit": "count",
+      "kind": "stated",
+      "quote": "A key differentiator of the business is its network of more than 270 franchisees",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f2",
+      "label": "GradeEight annual sales",
+      "value": 110,
+      "unit": "usd_m",
+      "kind": "stated",
+      "quote": "GradeEight Holdings generates approximately $110 million in annual sales",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f3",
+      "label": "DSG revenue FY2025",
+      "value": 1980.0,
+      "unit": "usd_m",
+      "kind": "fact",
+      "quote": "",
+      "fact": "revenue_fy",
+      "formula": ""
+     },
+     {
+      "id": "f4",
+      "label": "Target sales as % of DSG FY2025 revenue",
+      "value": 5.6,
+      "unit": "percent",
+      "kind": "computed",
+      "quote": "",
+      "fact": "",
+      "formula": "f2 / f3 * 100"
+     }
+    ],
+    "not_disclosed": [
+     "Purchase price / enterprise value",
+     "Valuation multiple (EV/sales or EV/EBITDA)",
+     "GradeEight EBITDA or margin",
+     "Expected synergies"
+    ],
+    "banker_prompt": "I cover industrial distribution names. What does DSG's acquisition of GradeEight (Winzer and FastServ Supply) tell me, and what should I ask a peer's CFO?",
+    "follow_up": "How much balance-sheet capacity does DSG have to fund this with cash and revolver availability, given its cash and long-term debt at the latest quarter?"
+   },
+   "stop_reason": "end_turn"
+  },
+  {
+   "deal": "ecg",
+   "workflow": "snapshot",
+   "status": "succeeded",
+   "output": {
+    "answer": "Everus Construction Group (ECG) has agreed to buy Epsilon Industries, a designer and manufacturer of complex modular mechanical and electrical building infrastructure systems, offering design-assist, custom fabrication and turnkey field installation for data center, advanced manufacturing and healthcare end markets from facilities in the U.S. and Canada. The headline price is $295 million in cash, subject to customary adjustments, funded with a mix of cash on hand and borrowings under Everus' credit facilities. For context, Everus reported $293.4 million of cash at March 31, 2026. Epsilon expects calendar 2026 revenue of approximately $250 million, which implies about 1.18x revenue on our math; the release gives the EBITDA margin only as \"low double digits\" and states no EBITDA dollar figure or deal multiple, and close is expected in the third quarter of 2026, subject to regulatory approvals.",
+    "figures": [
+     {
+      "id": "f1",
+      "label": "Purchase price, cash",
+      "value": 295,
+      "unit": "usd_m",
+      "kind": "stated",
+      "quote": "for $295 million in cash, subject to customary adjustments",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f2",
+      "label": "Epsilon expected CY2026 revenue",
+      "value": 250,
+      "unit": "usd_m",
+      "kind": "stated",
+      "quote": "Epsilon expects to generate revenue of approximately $250 million",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f3",
+      "label": "Implied price / CY2026E revenue",
+      "value": 1.18,
+      "unit": "multiple",
+      "kind": "computed",
+      "quote": "",
+      "fact": "",
+      "formula": "f1 / f2"
+     },
+     {
+      "id": "f4",
+      "label": "Everus cash and equivalents at 2026-03-31",
+      "value": 293.4,
+      "unit": "usd_m",
+      "kind": "fact",
+      "quote": "",
+      "fact": "cash_latest",
+      "formula": ""
+     }
+    ],
+    "not_disclosed": [
+     "Epsilon EBITDA in dollars (margin given only as low double digits)",
+     "EV/EBITDA or any deal multiple stated by the company",
+     "Split between cash on hand and credit facility borrowings"
+    ],
+    "banker_prompt": "Give me the one-paragraph version of Everus Construction Group's announced acquisition of Epsilon Industries: what Epsilon does, the headline price, how it is paid and funded, and when it is expected to close.",
+    "follow_up": "How does the $295 million purchase compare with Everus' cash and long-term debt at March 31, 2026, and what might pro forma leverage look like?"
+   },
+   "stop_reason": "end_turn"
+  },
+  {
+   "deal": "ecg",
+   "workflow": "scale",
+   "status": "succeeded",
+   "output": {
+    "answer": "Everus is paying $295 million in cash for Epsilon Industries, which is about 7.9% of Everus' latest fiscal-year revenue of $3,746.4 million, so the deal is a bolt-on relative to the buyer's top line. Against the balance sheet it is bigger: the price is about 100.5% of the $293.4 million of cash Everus reported at its latest balance sheet date, so the price slightly exceeds cash on hand. That is consistent with the release, which says the deal will be funded with a combination of cash on hand and borrowings under the company's credit facilities.",
+    "figures": [
+     {
+      "id": "f1",
+      "label": "Headline purchase price",
+      "value": 295,
+      "unit": "usd_m",
+      "kind": "stated",
+      "quote": "for $295 million in cash, subject to customary adjustments",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f2",
+      "label": "Everus revenue, FY2025",
+      "value": 3746.4,
+      "unit": "usd_m",
+      "kind": "fact",
+      "quote": "",
+      "fact": "revenue_fy",
+      "formula": ""
+     },
+     {
+      "id": "f3",
+      "label": "Everus cash and cash equivalents, as of 2026-03-31",
+      "value": 293.4,
+      "unit": "usd_m",
+      "kind": "fact",
+      "quote": "",
+      "fact": "cash_latest",
+      "formula": ""
+     },
+     {
+      "id": "f4",
+      "label": "Price as % of buyer FY revenue",
+      "value": 7.9,
+      "unit": "percent",
+      "kind": "computed",
+      "quote": "",
+      "fact": "",
+      "formula": "f1 / f2 * 100"
+     },
+     {
+      "id": "f5",
+      "label": "Price as % of buyer cash",
+      "value": 100.5,
+      "unit": "percent",
+      "kind": "computed",
+      "quote": "",
+      "fact": "",
+      "formula": "f1 / f3 * 100"
+     }
+    ],
+    "not_disclosed": [
+     "The split between cash on hand and credit facility borrowings used to fund the deal",
+     "Epsilon EBITDA in dollars (the release gives only a margin described as low double digits)"
+    ],
+    "banker_prompt": "How big is the Epsilon Industries acquisition for Everus Construction Group? Compare the $295 million price with Everus' revenue and cash on hand.",
+    "follow_up": "What would Everus' pro forma leverage look like if most of the $295 million is funded with credit facility borrowings on top of its existing long-term debt?"
+   },
+   "stop_reason": "end_turn"
+  },
+  {
+   "deal": "ecg",
+   "workflow": "valuation",
+   "status": "succeeded",
+   "output": {
+    "answer": "The release does not state a multiple, but it supports a sales multiple: Everus is paying $295 million in cash (subject to customary adjustments) for Epsilon, which expects about $250 million of revenue for full calendar year 2026, implying roughly 1.18x estimated 2026 revenue. The release gives no dollar EBITDA figure, only that 2026 EBITDA margin is expected in the \"low double digits,\" so an EBITDA multiple cannot be computed without estimating. Note that the price is a cash purchase price, not a stated enterprise value, and Epsilon's net debt or cash is not disclosed.",
+    "figures": [
+     {
+      "id": "f1",
+      "label": "Purchase price (cash, subject to customary adjustments)",
+      "value": 295,
+      "unit": "usd_m",
+      "kind": "stated",
+      "quote": "for $295 million in cash, subject to customary adjustments",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f2",
+      "label": "Epsilon expected full calendar year 2026 revenue",
+      "value": 250,
+      "unit": "usd_m",
+      "kind": "stated",
+      "quote": "Epsilon expects to generate revenue of approximately $250 million",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f3",
+      "label": "Implied price / estimated 2026 revenue",
+      "value": 1.18,
+      "unit": "multiple",
+      "kind": "computed",
+      "quote": "",
+      "fact": "",
+      "formula": "f1 / f2"
+     }
+    ],
+    "not_disclosed": [
+     "Stated valuation multiple",
+     "Epsilon 2026 EBITDA in dollars (only a 'low double digits' margin is given)",
+     "Implied EV/EBITDA multiple",
+     "Epsilon net debt or cash, so enterprise value versus purchase price is unclear",
+     "Historical Epsilon revenue or earnings"
+    ],
+    "banker_prompt": "What multiple is Everus Construction Group paying for Epsilon Industries, and on what earnings or sales figure?",
+    "follow_up": "How will Everus fund the $295 million price given its cash and credit facility capacity, and what does that do to its leverage?"
+   },
+   "stop_reason": "end_turn"
+  },
+  {
+   "deal": "ecg",
+   "workflow": "call_prep",
+   "status": "succeeded",
+   "output": {
+    "answer": "Everus is buying Epsilon Industries for $295 million in cash to deepen its push into off-site modular and prefabricated mechanical and electrical work, adding prefab capacity that it says opens up Florida, Texas, the Mid-Atlantic and the Northeast and strengthens its position in data center, advanced manufacturing and healthcare. Epsilon expects about $250 million of 2026 revenue, which is roughly 6.7% of Everus' 2025 revenue, and the price works out to about 1.18x that revenue. The release gives Epsilon's EBITDA margin only as \"low double digits\" with no dollar figure, so an EV/EBITDA multiple cannot be derived. A question for a peer CFO: with a listed specialty contractor now paying to acquire modular MEP fabrication capacity, are you building prefab shops in-house or looking to buy it, and how much of your data center backlog already runs through off-site fabrication?",
+    "figures": [
+     {
+      "id": "f1",
+      "label": "Purchase price (cash)",
+      "value": 295,
+      "unit": "usd_m",
+      "kind": "stated",
+      "quote": "for $295 million in cash, subject to customary adjustments",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f2",
+      "label": "Epsilon expected CY2026 revenue",
+      "value": 250,
+      "unit": "usd_m",
+      "kind": "stated",
+      "quote": "Epsilon expects to generate revenue of approximately $250 million",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f3",
+      "label": "Everus FY2025 revenue",
+      "value": 3746.4,
+      "unit": "usd_m",
+      "kind": "fact",
+      "quote": "",
+      "fact": "revenue_fy",
+      "formula": ""
+     },
+     {
+      "id": "f4",
+      "label": "Epsilon revenue as % of Everus FY2025 revenue",
+      "value": 6.7,
+      "unit": "percent",
+      "kind": "computed",
+      "quote": "",
+      "fact": "",
+      "formula": "f2 / f3 * 100"
+     },
+     {
+      "id": "f5",
+      "label": "Price / Epsilon expected 2026 revenue",
+      "value": 1.18,
+      "unit": "multiple",
+      "kind": "computed",
+      "quote": "",
+      "fact": "",
+      "formula": "f1 / f2"
+     }
+    ],
+    "not_disclosed": [
+     "Epsilon EBITDA in dollars (margin given only as 'low double digits')",
+     "EV/EBITDA multiple",
+     "Epsilon backlog value",
+     "Quantified synergies",
+     "Split between cash on hand and credit facility borrowings"
+    ],
+    "banker_prompt": "I cover building services names. What does Everus' $295 million acquisition of Epsilon Industries tell me, and what should I ask a peer's CFO?",
+    "follow_up": "How does Everus fund the $295 million against its cash and long-term debt as of March 31, 2026, and what does that do to its leverage?"
+   },
+   "stop_reason": "end_turn"
+  },
+  {
+   "deal": "fele",
+   "workflow": "snapshot",
+   "status": "succeeded",
+   "output": {
+    "answer": "Franklin Electric has agreed to buy Challenge Pumps Holdings, a Perth-based maker of high-head underground mine dewatering pumps, engineered pumping systems and aftermarket parts and service, with more than 55% of revenue from recurring aftermarket activity over the past three years. The price is approximately $181 million in cash, subject to customary adjustments, plus up to $14 million of contingent consideration tied to post-closing revenue performance. It will be funded with cash on hand and borrowings under existing credit facilities, leaving pro forma net leverage of approximately 1.8x, and is expected to close in 2026 once the target's audit and customary conditions are complete. Challenge generated approximately $52 million of revenue and $18 million of EBITDA in FY2026 (June year-end), an approximately 35% margin; the release states no multiple, but the cash price implies roughly 10.1x EBITDA before the earnout and any adjustments.",
+    "figures": [
+     {
+      "id": "f1",
+      "label": "Aftermarket share of target revenue (past three years)",
+      "value": 55,
+      "unit": "percent",
+      "kind": "stated",
+      "quote": "More than 55% of Challenge Pumps' revenue over the past three years has been derived from recurring aftermarket activity",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f2",
+      "label": "Headline cash purchase price",
+      "value": 181,
+      "unit": "usd_m",
+      "kind": "stated",
+      "quote": "Franklin Electric will acquire Challenge Pumps for approximately US$181 million (A$259 million) in cash",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f3",
+      "label": "Maximum contingent consideration",
+      "value": 14,
+      "unit": "usd_m",
+      "kind": "stated",
+      "quote": "plus contingent consideration of up to US$14 million (A$20 million) tied to future revenue performance following closing",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f4",
+      "label": "Pro forma net leverage ratio",
+      "value": 1.8,
+      "unit": "multiple",
+      "kind": "stated",
+      "quote": "Franklin Electric expects to have a net leverage ratio1 of approximately 1.8x following the close of the transaction",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f5",
+      "label": "Target FY2026 revenue",
+      "value": 52,
+      "unit": "usd_m",
+      "kind": "stated",
+      "quote": "The company generated approximately US$52 million (A$73 million) in revenue and US$18 million (A$26 million) in EBITDA1 in FY2026 ending in June",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f6",
+      "label": "Target FY2026 EBITDA",
+      "value": 18,
+      "unit": "usd_m",
+      "kind": "stated",
+      "quote": "The company generated approximately US$52 million (A$73 million) in revenue and US$18 million (A$26 million) in EBITDA1 in FY2026 ending in June",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f7",
+      "label": "Target EBITDA margin",
+      "value": 35,
+      "unit": "percent",
+      "kind": "stated",
+      "quote": "representing EBITDA margins1 of approximately 35%",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f8",
+      "label": "Implied cash price / FY2026 EBITDA",
+      "value": 10.1,
+      "unit": "multiple",
+      "kind": "computed",
+      "quote": "",
+      "fact": "",
+      "formula": "f2 / f6"
+     }
+    ],
+    "not_disclosed": [
+     "Transaction multiple as stated by the company (only an implied multiple can be computed)",
+     "Whether the US$181 million price is an enterprise value or equity value, and the target's net debt",
+     "Specific expected closing date beyond 'in 2026'",
+     "Quantified revenue or cost synergy amounts",
+     "Amount of new borrowing versus cash on hand used to fund the deal"
+    ],
+    "banker_prompt": "Give me the one-paragraph version of Franklin Electric's announced acquisition of Challenge Pumps: who they are buying, what it does, the headline price, how it is paid and funded, and when it is expected to close.",
+    "follow_up": "How does the implied multiple on Challenge Pumps compare with Franklin Electric's own valuation, and what does the 1.8x pro forma net leverage imply for its capacity to do further deals?"
+   },
+   "stop_reason": "end_turn"
+  },
+  {
+   "deal": "fele",
+   "workflow": "scale",
+   "status": "succeeded",
+   "output": {
+    "answer": "Franklin Electric is paying approximately $181 million in cash for Challenge Pumps, plus up to $14 million of revenue-linked contingent consideration. That headline price is about 8.5% of FELE's FY2025 revenue of $2,131.2 million, so it is a modest bolt-on relative to the buyer's size. The price is roughly 113.8% of the $159.1 million of cash FELE held at September 30, 2026, which fits the plan to fund the deal with a mix of cash on hand and borrowings under existing credit facilities. Management expects net leverage of approximately 1.8x after closing.",
+    "figures": [
+     {
+      "id": "f1",
+      "label": "Headline cash purchase price",
+      "value": 181,
+      "unit": "usd_m",
+      "kind": "stated",
+      "quote": "Franklin Electric will acquire Challenge Pumps for approximately US$181 million (A$259 million) in cash",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f2",
+      "label": "Maximum contingent consideration",
+      "value": 14,
+      "unit": "usd_m",
+      "kind": "stated",
+      "quote": "plus contingent consideration of up to US$14 million (A$20 million) tied to future revenue performance following closing",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f3",
+      "label": "FELE FY2025 revenue",
+      "value": 2131.2,
+      "unit": "usd_m",
+      "kind": "fact",
+      "quote": "",
+      "fact": "revenue_fy",
+      "formula": ""
+     },
+     {
+      "id": "f4",
+      "label": "FELE cash and equivalents at 2026-09-30",
+      "value": 159.1,
+      "unit": "usd_m",
+      "kind": "fact",
+      "quote": "",
+      "fact": "cash_latest",
+      "formula": ""
+     },
+     {
+      "id": "f5",
+      "label": "Price as % of FY2025 revenue",
+      "value": 8.5,
+      "unit": "percent",
+      "kind": "computed",
+      "quote": "",
+      "fact": "",
+      "formula": "f1 / f3 * 100"
+     },
+     {
+      "id": "f6",
+      "label": "Price as % of latest cash",
+      "value": 113.8,
+      "unit": "percent",
+      "kind": "computed",
+      "quote": "",
+      "fact": "",
+      "formula": "f1 / f4 * 100"
+     },
+     {
+      "id": "f7",
+      "label": "Expected pro forma net leverage",
+      "value": 1.8,
+      "unit": "multiple",
+      "kind": "stated",
+      "quote": "Franklin Electric expects to have a net leverage ratio1 of approximately 1.8x following the close of the transaction",
+      "fact": "",
+      "formula": ""
+     }
+    ],
+    "not_disclosed": [],
+    "banker_prompt": "How big is the Challenge Pumps acquisition for Franklin Electric? Compare the price with FELE's revenue and cash on hand.",
+    "follow_up": "What EBITDA multiple is Franklin Electric paying for Challenge Pumps, with and without the earnout?"
+   },
+   "stop_reason": "end_turn"
+  },
+  {
+   "deal": "fele",
+   "workflow": "valuation",
+   "status": "succeeded",
+   "output": {
+    "answer": "Franklin Electric does not state a multiple, but the release supports one: the $181 million cash price is about 10.1x Challenge Pumps' $18 million of FY2026 (year ended June) EBITDA, which the release footnotes as Adjusted EBITDA, and about 3.5x its $52 million of FY2026 revenue. Both are trailing-year figures, and the release notes that the target's audit is still being completed. If the full $14 million revenue-based earnout is paid, total consideration of $195 million implies about 10.8x the same EBITDA. The release does not say whether the $181 million is on a cash-free, debt-free basis, so treat these as headline price multiples, not confirmed enterprise-value multiples.",
+    "figures": [
+     {
+      "id": "f1",
+      "label": "Upfront cash purchase price",
+      "value": 181,
+      "unit": "usd_m",
+      "kind": "stated",
+      "quote": "Franklin Electric will acquire Challenge Pumps for approximately US$181 million (A$259 million) in cash",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f2",
+      "label": "Challenge Pumps FY2026 (June YE) Adjusted EBITDA",
+      "value": 18,
+      "unit": "usd_m",
+      "kind": "stated",
+      "quote": "The company generated approximately US$52 million (A$73 million) in revenue and US$18 million (A$26 million) in EBITDA1 in FY2026 ending in June",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f3",
+      "label": "Challenge Pumps FY2026 (June YE) revenue",
+      "value": 52,
+      "unit": "usd_m",
+      "kind": "stated",
+      "quote": "The company generated approximately US$52 million (A$73 million) in revenue and US$18 million (A$26 million) in EBITDA1 in FY2026 ending in June",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f4",
+      "label": "Maximum contingent consideration (earnout)",
+      "value": 14,
+      "unit": "usd_m",
+      "kind": "stated",
+      "quote": "plus contingent consideration of up to US$14 million (A$20 million) tied to future revenue performance following closing",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f5",
+      "label": "Upfront price / FY2026 EBITDA",
+      "value": 10.1,
+      "unit": "multiple",
+      "kind": "computed",
+      "quote": "",
+      "fact": "",
+      "formula": "f1 / f2"
+     },
+     {
+      "id": "f6",
+      "label": "Upfront price / FY2026 revenue",
+      "value": 3.5,
+      "unit": "multiple",
+      "kind": "computed",
+      "quote": "",
+      "fact": "",
+      "formula": "f1 / f3"
+     },
+     {
+      "id": "f7",
+      "label": "Total consideration including full earnout",
+      "value": 195,
+      "unit": "usd_m",
+      "kind": "computed",
+      "quote": "",
+      "fact": "",
+      "formula": "f1 + f4"
+     },
+     {
+      "id": "f8",
+      "label": "Total consideration incl. earnout / FY2026 EBITDA",
+      "value": 10.8,
+      "unit": "multiple",
+      "kind": "computed",
+      "quote": "",
+      "fact": "",
+      "formula": "f7 / f2"
+     }
+    ],
+    "not_disclosed": [
+     "A valuation multiple stated by Franklin Electric",
+     "Whether the US$181 million price is on a cash-free, debt-free (enterprise value) basis",
+     "Forward (FY2027 or calendar 2027) target revenue or EBITDA",
+     "Quantified revenue or cost synergies"
+    ],
+    "banker_prompt": "What multiple is Franklin Electric paying for Challenge Pumps, and on what earnings or sales figure?",
+    "follow_up": "How does the roughly 1.8x pro forma net leverage Franklin Electric guides to compare with its leverage before the Challenge Pumps deal, based on its September 2026 balance sheet?"
+   },
+   "stop_reason": "end_turn"
+  },
+  {
+   "deal": "fele",
+   "workflow": "call_prep",
+   "status": "succeeded",
+   "output": {
+    "answer": "Franklin Electric says the $181 million cash purchase of Challenge Pumps deepens its position in underground mine dewatering and mineral extraction water management, and adds recurring aftermarket revenue: more than 55% of Challenge's revenue has come from parts and services over the last three years. Challenge generated $52 million of revenue and $18 million of EBITDA in FY2026, about a 35% margin, so the headline price is roughly 10.1x trailing EBITDA before the earnout, and Franklin still expects net leverage of about 1.8x after close. The release does not quantify the revenue or cost synergies or the size of the expected 2027 Adjusted EPS accretion. The question for a peer CFO: with an aftermarket-heavy mining dewatering asset changing hands at about 10.1x, are you seeing mining and aftermarket-rich pump assets command a premium, and does that shift whether you build or buy mining exposure?",
+    "figures": [
+     {
+      "id": "f1",
+      "label": "Cash purchase price",
+      "value": 181,
+      "unit": "usd_m",
+      "kind": "stated",
+      "quote": "Franklin Electric will acquire Challenge Pumps for approximately US$181 million (A$259 million) in cash",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f2",
+      "label": "Challenge FY2026 revenue",
+      "value": 52,
+      "unit": "usd_m",
+      "kind": "stated",
+      "quote": "The company generated approximately US$52 million (A$73 million) in revenue and US$18 million (A$26 million) in EBITDA1 in FY2026 ending in June",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f3",
+      "label": "Challenge FY2026 EBITDA",
+      "value": 18,
+      "unit": "usd_m",
+      "kind": "stated",
+      "quote": "The company generated approximately US$52 million (A$73 million) in revenue and US$18 million (A$26 million) in EBITDA1 in FY2026 ending in June",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f4",
+      "label": "Aftermarket share of revenue (minimum)",
+      "value": 55,
+      "unit": "percent",
+      "kind": "stated",
+      "quote": "with more than 55% of revenue generated from parts and services over the last three years",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f5",
+      "label": "EBITDA margin",
+      "value": 35,
+      "unit": "percent",
+      "kind": "stated",
+      "quote": "representing EBITDA margins1 of approximately 35%",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f6",
+      "label": "Pro forma net leverage",
+      "value": 1.8,
+      "unit": "multiple",
+      "kind": "stated",
+      "quote": "Franklin Electric expects to have a net leverage ratio1 of approximately 1.8x following the close of the transaction",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f7",
+      "label": "Price / FY2026 EBITDA (excl. earnout)",
+      "value": 10.1,
+      "unit": "multiple",
+      "kind": "computed",
+      "quote": "",
+      "fact": "",
+      "formula": "f1 / f3"
+     }
+    ],
+    "not_disclosed": [
+     "Quantified revenue and cost synergy targets",
+     "Size of the expected 2027 Adjusted EPS accretion"
+    ],
+    "banker_prompt": "I cover pumps and water names. What does Franklin Electric's acquisition of Challenge Pumps tell me, and what should I ask a peer's CFO?",
+    "follow_up": "Including the up-to earnout, what is the implied multiple on Challenge Pumps' FY2026 EBITDA, and how large is the deal relative to Franklin Electric's own revenue?"
+   },
+   "stop_reason": "end_turn"
+  },
+  {
+   "deal": "ttmi",
+   "workflow": "snapshot",
+   "status": "succeeded",
+   "output": {
+    "answer": "TTM Technologies has agreed to buy EPIQ Design Solutions LLC (Epiq Solutions), a Veritas Capital portfolio company that makes open-architecture, AI-enabled software-defined radios, high-performance RF products and radiation-tolerant space compute for signals intelligence and electronic warfare. The price is approximately $1.1 billion, all cash and subject to customary closing adjustments. It is funded by committed financing from JPMorgan, Bank of America and Barclays, and TTM puts the synergy-adjusted multiple at 17.4x expected 2027 Adjusted EBITDA, assuming $9 million of run-rate synergies, with net leverage of 2.3x at close coming down to 1.5x to 1.7x afterward. The release does not give an expected closing date for Epiq or any Epiq revenue or EBITDA figures; the late Q3 closing it mentions refers to the separate Swiss Technology Group and ILFA deals.",
+    "figures": [
+     {
+      "id": "f1",
+      "label": "Headline purchase price (all cash)",
+      "value": 1100,
+      "unit": "usd_m",
+      "kind": "stated",
+      "quote": "for approximately $1.1 billion in an all-cash transaction, subject to customary closing adjustments.",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f2",
+      "label": "Synergy-adjusted EV / expected 2027 Adjusted EBITDA",
+      "value": 17.4,
+      "unit": "multiple",
+      "kind": "stated",
+      "quote": "Synergy-adjusted transaction multiple estimated to be 17.4x expected Adjusted 2027 EBITDA",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f3",
+      "label": "Assumed run-rate EBITDA synergies",
+      "value": 9,
+      "unit": "usd_m",
+      "kind": "stated",
+      "quote": "Assumes run-rate EBITDA synergies of $9 million",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f4",
+      "label": "Total net leverage at close",
+      "value": 2.3,
+      "unit": "multiple",
+      "kind": "stated",
+      "quote": "we estimate total net leverage of 2.3x",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f5",
+      "label": "Target net leverage, low end",
+      "value": 1.5,
+      "unit": "multiple",
+      "kind": "stated",
+      "quote": "within the range of 1.5x to 1.7x",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f6",
+      "label": "Target net leverage, high end",
+      "value": 1.7,
+      "unit": "multiple",
+      "kind": "stated",
+      "quote": "within the range of 1.5x to 1.7x",
+      "fact": "",
+      "formula": ""
+     }
+    ],
+    "not_disclosed": [
+     "Expected closing date or timing for the Epiq acquisition",
+     "Epiq revenue (historical or projected)",
+     "Epiq standalone Adjusted EBITDA figure (historical or 2027 expected)",
+     "Amount and terms of the committed debt financing"
+    ],
+    "banker_prompt": "Give me the one-paragraph version of TTM Technologies's announced acquisition of Epiq Solutions: who they are buying, what it does, the headline price, how it is paid and funded, and when it is expected to close.",
+    "follow_up": "How does the roughly $1.1 billion price compare with TTM's latest cash and long-term debt, and what does that imply for how much new debt the bank financing has to cover?"
+   },
+   "stop_reason": "end_turn"
+  },
+  {
+   "deal": "ttmi",
+   "workflow": "scale",
+   "status": "succeeded",
+   "output": {
+    "answer": "TTM is paying approximately $1.1 billion in cash for Epiq, which is about 37.8% of TTM's latest fiscal-year revenue of $2906.3 million, a meaningful but not transformational deal by top-line scale. The price is about 216.6% of TTM's latest cash balance of $507.9 million, so it cannot be funded from cash on hand. TTM says it has committed financing from JPMorgan, Bank of America and Barclays, and estimates total net leverage of 2.3x at close. Epiq's own revenue is not disclosed, so we cannot size the target relative to TTM on revenue.",
+    "figures": [
+     {
+      "id": "f1",
+      "label": "Headline purchase price",
+      "value": 1100,
+      "unit": "usd_m",
+      "kind": "stated",
+      "quote": "for approximately $1.1 billion in an all-cash transaction",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f2",
+      "label": "TTM revenue, latest fiscal year",
+      "value": 2906.3,
+      "unit": "usd_m",
+      "kind": "fact",
+      "quote": "",
+      "fact": "revenue_fy",
+      "formula": ""
+     },
+     {
+      "id": "f3",
+      "label": "TTM cash and cash equivalents, latest balance sheet",
+      "value": 507.9,
+      "unit": "usd_m",
+      "kind": "fact",
+      "quote": "",
+      "fact": "cash_latest",
+      "formula": ""
+     },
+     {
+      "id": "f4",
+      "label": "Price as % of TTM FY revenue",
+      "value": 37.8,
+      "unit": "percent",
+      "kind": "computed",
+      "quote": "",
+      "fact": "",
+      "formula": "f1 / f2 * 100"
+     },
+     {
+      "id": "f5",
+      "label": "Price as % of TTM cash",
+      "value": 216.6,
+      "unit": "percent",
+      "kind": "computed",
+      "quote": "",
+      "fact": "",
+      "formula": "f1 / f3 * 100"
+     },
+     {
+      "id": "f6",
+      "label": "Estimated total net leverage at close",
+      "value": 2.3,
+      "unit": "multiple",
+      "kind": "stated",
+      "quote": "we estimate total net leverage of 2.3x",
+      "fact": "",
+      "formula": ""
+     }
+    ],
+    "not_disclosed": [
+     "Epiq revenue",
+     "Split of funding between new debt and cash on hand"
+    ],
+    "banker_prompt": "How big is the Epiq Solutions deal for TTM Technologies? Compare the $1.1 billion price with TTM's revenue and cash on hand.",
+    "follow_up": "What does the 17.4x synergy-adjusted 2027 EBITDA multiple imply for Epiq's expected 2027 Adjusted EBITDA?"
+   },
+   "stop_reason": "end_turn"
+  },
+  {
+   "deal": "ttmi",
+   "workflow": "valuation",
+   "status": "succeeded",
+   "output": {
+    "answer": "TTM Technologies is paying approximately $1.1 billion in cash for Epiq Solutions, which the release puts at 17.4x expected adjusted 2027 EBITDA on a synergy-adjusted basis. That basis assumes run-rate EBITDA synergies of $9 million. The release does not give Epiq's dollar EBITDA, revenue or a standalone multiple, so we cannot show a multiple before synergies or a sales multiple.",
+    "figures": [
+     {
+      "id": "f1",
+      "label": "Purchase price (all cash)",
+      "value": 1100,
+      "unit": "usd_m",
+      "kind": "stated",
+      "quote": "for approximately $1.1 billion in an all-cash transaction",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f2",
+      "label": "Synergy-adjusted multiple of expected Adjusted 2027 EBITDA",
+      "value": 17.4,
+      "unit": "multiple",
+      "kind": "stated",
+      "quote": "Synergy-adjusted transaction multiple estimated to be 17.4x expected Adjusted 2027 EBITDA",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f3",
+      "label": "Assumed run-rate EBITDA synergies",
+      "value": 9,
+      "unit": "usd_m",
+      "kind": "stated",
+      "quote": "Assumes run-rate EBITDA synergies of $9 million",
+      "fact": "",
+      "formula": ""
+     }
+    ],
+    "not_disclosed": [
+     "Epiq expected 2027 adjusted EBITDA in dollars",
+     "Epiq standalone (pre-synergy) EBITDA multiple",
+     "Epiq revenue and any revenue multiple",
+     "Epiq historical or 2026 EBITDA"
+    ],
+    "banker_prompt": "What multiple is TTM Technologies paying for Epiq Solutions, and on what earnings or sales figure?",
+    "follow_up": "How will TTM fund the $1.1 billion, and what does the 2.3x net leverage at close imply for its balance sheet?"
+   },
+   "stop_reason": "end_turn"
+  },
+  {
+   "deal": "ttmi",
+   "workflow": "call_prep",
+   "status": "succeeded",
+   "output": {
+    "answer": "TTM is positioning the approximately $1.1 billion all-cash Epiq deal as a step 'up the chain' from interconnect and RF components into software-defined radios and space compute for signals intelligence and electronic warfare, adding what it calls a high-margin, long-cycle business. It is paying 17.4x synergy-adjusted 2027 Adjusted EBITDA, which assumes $9 million of run-rate synergies, with net leverage of 2.3x at close that it expects to bring down to 1.5x to 1.7x. Epiq's revenue, standalone EBITDA and the size of the expected EPS accretion are not disclosed. The question for a peer CFO: with a PCB and RF supplier paying 17.4x to own defense subsystems, are you weighing your own vertical integration into higher-value defense electronics, and what multiple and leverage ceiling would you accept to do it?",
+    "figures": [
+     {
+      "id": "f1",
+      "label": "Purchase price",
+      "value": 1100,
+      "unit": "usd_m",
+      "kind": "stated",
+      "quote": "for approximately $1.1 billion in an all-cash transaction",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f2",
+      "label": "Synergy-adjusted multiple of expected 2027 Adjusted EBITDA",
+      "value": 17.4,
+      "unit": "multiple",
+      "kind": "stated",
+      "quote": "Synergy-adjusted transaction multiple estimated to be 17.4x expected Adjusted 2027 EBITDA",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f3",
+      "label": "Run-rate EBITDA synergies assumed",
+      "value": 9,
+      "unit": "usd_m",
+      "kind": "stated",
+      "quote": "Assumes run-rate EBITDA synergies of $9 million",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f4",
+      "label": "Net leverage at close",
+      "value": 2.3,
+      "unit": "multiple",
+      "kind": "stated",
+      "quote": "At the close of the transaction, we estimate total net leverage of 2.3x",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f5",
+      "label": "Target net leverage, low end",
+      "value": 1.5,
+      "unit": "multiple",
+      "kind": "stated",
+      "quote": "the range of 1.5x to 1.7x within 12-18 months",
+      "fact": "",
+      "formula": ""
+     },
+     {
+      "id": "f6",
+      "label": "Target net leverage, high end",
+      "value": 1.7,
+      "unit": "multiple",
+      "kind": "stated",
+      "quote": "the range of 1.5x to 1.7x within 12-18 months",
+      "fact": "",
+      "formula": ""
+     }
+    ],
+    "not_disclosed": [
+     "Epiq revenue",
+     "Epiq standalone Adjusted EBITDA",
+     "Size of expected Non-GAAP diluted EPS accretion"
+    ],
+    "banker_prompt": "I cover electronics manufacturing names. What does TTM Technologies' $1.1 billion acquisition of Epiq Solutions tell me, and what should I ask a peer's CFO?",
+    "follow_up": "How does TTM's leverage after closing compare with its current cash and long-term debt, and how much room does that leave for its other planned acquisitions?"
+   },
+   "stop_reason": "end_turn"
+  }
+ ]
+}

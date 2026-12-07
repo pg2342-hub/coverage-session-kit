@@ -15,7 +15,25 @@
     "cache_write": 57591
    },
    "usd": 0.83
+  },
+  {
+   "batch": "msgbatch_01LmYCF38wvkkR59oiTkRZDk",
+   "date": "2026-12-07",
+   "tag": null,
+   "runs": [
+    1,
+    2,
+    3
+   ],
+   "requests": 120,
+   "tokens": {
+    "input": 17361,
+    "output": 200207,
+    "cache_read": 625971,
+    "cache_write": 65121
+   },
+   "usd": 2.26
   }
  ],
- "total_usd": 0.83
+ "total_usd": 3.09
 }
