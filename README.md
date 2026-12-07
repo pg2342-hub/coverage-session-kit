@@ -6,7 +6,15 @@ Turns an industrials coverage team's live deals into ready-to-run onboarding ses
 
 ## What it found
 
-_Filled in from the recorded runs._
+Ten acquisitions announced by US-listed industrials companies between July 31 and December 3, 2026, four session questions each (deal snapshot, size against the buyer, what they paid, client call angle), three runs per question with claude-opus-5-5:
+
+- **36 of 40** session questions passed every check on all three runs and go in the kit.
+- **843 of 847** numbers traced to an exact quote in the release, a buyer filing fact, or a formula over traced numbers.
+- **5 of 120** answers were held back: a $52.00 per-share conversion price recorded as $52 million, a quote with a word the release does not have, a margin built on a table cell with no unit, and two answers that used stake percentages (65% and 100%) without a quote. Each held question passed on at least one other run.
+
+Only 5 of the 10 releases state an EBITDA multiple. For the rest, the kit works from the sales or EBITDA figures the release does give and says what is missing; Distribution Solutions Group's release gives no price at all, and the answers say so instead of estimating one.
+
+Model spend for every recorded run, pilot included, was $3.09 through the Message Batches API.
 
 ## Data
 

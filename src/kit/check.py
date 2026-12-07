@@ -45,6 +45,7 @@ _WORD_VALUES = {
 # Spelled-out counts are read in quotes (a release may say "eight locations"); in the answer text they are
 # words, not figures, so check_output reads answer numbers without them.
 _WORDS = re.compile(r"\b(" + "|".join(_WORD_VALUES) + r")\b", re.IGNORECASE)
+_MONTHS = "january|february|march|april|may|june|july|august|september|october|november|december"
 _SCALE = {"billion": 1000.0, "b": 1000.0, "million": 1.0, "m": 1.0, "thousand": 0.001, "k": 0.001, None: 1e-6}
 
 
@@ -54,7 +55,10 @@ def _num(whole: str, frac: str | None) -> tuple[float, int]:
 
 
 def numbers_in(text: str, words: bool = True) -> list[dict]:
-    """Numbers with their unit as written. Money goes to USD millions. Years and dates are left out."""
+    """Numbers with their unit as written; money in USD millions; years and dates left out.
+
+    words=True reads a quote (spelled-out counts and lengths of time count). words=False reads answer text.
+    """
     found: list[dict] = []
     taken: list[tuple[int, int]] = []
 
@@ -80,14 +84,15 @@ def numbers_in(text: str, words: bool = True) -> list[dict]:
         if d == 0 and 1900 <= v <= 2100:
             continue  # a year
         before = text[max(0, m.start() - 12) : m.start()].lower()
-        after = text[m.end() : m.end() + 3]
+        after = text[m.end() : m.end() + 12]
         if re.search(r"(\b(q|fy|h)|\bquarter\s|\d[-/])$", before) or re.match(r"[-/]\d", after):
             continue  # Q3, FY25, dates such as 10-19 or 2026-10
-        if re.search(
-            r"(january|february|march|april|may|june|july|august|september|october|november|december)\s*$",
-            before,
+        if re.search(rf"({_MONTHS})\s*$", before) or re.match(rf"\s+({_MONTHS})\b", after, re.IGNORECASE):
+            continue  # a day of the month, written either way round
+        if not words and re.match(
+            r"[\s-]+(day|days|week|weeks|month|months|year|years)\b", after, re.IGNORECASE
         ):
-            continue  # a day of the month
+            continue  # a length of time (trailing 12 months, a 180-day lock-up) is not a figure
         found.append({"unit": "count", "value": v, "decimals": d, "scale": 1.0, "text": m.group(0)})
     for m in _WORDS.finditer(text) if words else ():
         if free(m):

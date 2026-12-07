@@ -108,3 +108,9 @@ def test_spelled_counts_and_hyphenated_numbers_in_quotes():
     assert any(n["value"] == 180 for n in numbers_in("subject to a 180-day lock-up"))
     assert numbers_in("filed 2026-10-19") == []
     assert all(n["unit"] != "count" for n in numbers_in("one of the largest", words=False))
+
+
+def test_dates_and_time_spans_are_not_figures():
+    assert numbers_in("At 30 June 2026 it held", words=False) == []
+    assert numbers_in("for the trailing 12 months and a 180-day lock-up", words=False) == []
+    assert [n["value"] for n in numbers_in("with 34 locations", words=False)] == [34.0]
