@@ -1,0 +1,58 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Coverage session kit</title>
+<meta name="description" content="__DESCRIPTION__">
+<style>
+__SHARED_CSS__
+.sumbar{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-bottom:1px solid var(--rule)}
+.sumbar div{padding:18px 24px}
+.sumbar div+div{border-left:1px solid var(--rule-soft)}
+.sumbar b{display:block;font:300 40px/1 var(--serif)}
+.sumbar span{display:block;color:var(--ink-2);font-size:14px;line-height:1.35;margin-top:6px}
+.boardwrap{padding:18px 24px 6px}
+.board{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px}
+.tile{all:unset;box-sizing:border-box;cursor:pointer;display:flex;flex-direction:column;gap:8px;padding:14px 14px 12px;border:1px solid var(--rule);border-radius:12px;background:var(--paper);transition:transform .2s var(--ease),box-shadow .2s}
+.tile:hover,.tile:focus-visible{transform:translateY(-2px);box-shadow:0 8px 16px -10px rgb(27 26 23/.45)}
+.tile[aria-pressed=true]{background:var(--paper);color:var(--ink);border-color:var(--ink);box-shadow:0 0 0 1px var(--ink)}
+.tile[hidden]{display:none}
+.tile .tk{font:500 12px/1 var(--mono);color:var(--ink-2)}
+.tile b{font:300 19px/1.15 var(--serif)}
+.tile .sub{font-size:13px;color:var(--ink-2)}
+.slots{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin-top:2px}
+.slot{display:flex;gap:3px}
+.dot{width:11px;height:11px;border-radius:3px;border:1.5px solid transparent}
+.dot.ready{background:var(--green)}
+.dot.held{background:var(--paper);border-color:var(--ink)}
+.tile .cnt{font-size:13px;color:var(--ink-2)}
+.tile .cnt b{font:500 13px/1 var(--sans);color:var(--ink)}
+.detail{border-top:1px solid var(--rule);padding:22px 24px 24px;background:var(--paper)}
+.dhead{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 20px;align-items:baseline}
+.dhead h3{margin:0;font:300 24px/1.2 var(--serif)}
+.dhead a{font-size:14px;color:var(--ink-2)}
+.wf{margin-top:18px;border:1px solid var(--rule);border-radius:12px;overflow:hidden}
+.wfh{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 16px;padding:12px 16px;background:#f7f7f5;border-bottom:1px solid var(--rule)}
+.wfh b{font:500 15px/1.2 var(--sans)}
+.badge{display:inline-flex;align-items:center;gap:8px;min-height:26px;padding:0 10px;border-radius:999px;font:500 12px/1 var(--mono);letter-spacing:.04em}
+.badge.ready{background:var(--green-wash);color:var(--green)}
+.badge.held{background:var(--ink);color:var(--paper)}
+.badge.part{border:1.5px dashed var(--ink);color:var(--ink)}
+.wfb{padding:14px 16px;display:grid;gap:12px}
+.ask{justify-self:start;max-width:46em;background:var(--ink);color:var(--paper);border-radius:14px 14px 14px 4px;padding:10px 14px;font-size:15px}
+.ans{font-size:16px;max-width:46em;margin:0}
+.nd{font-size:14px;color:var(--ink-2);margin:0}
+.figs{width:100%;border-collapse:collapse;font-size:14px}
+.figs td{padding:7px 8px;border-top:1px solid var(--rule-soft);vertical-align:top}
+.figs td.n{white-space:nowrap;text-align:right;font-variant-numeric:tabular-nums}
+.figs td.src{color:var(--ink-2);font-size:13px}
+.figs .ok{color:var(--green);font-weight:500;white-space:nowrap}
+.figs .no{font-weight:500;white-space:nowrap}
+.held-why{margin:0;padding:10px 14px;border:1.5px solid var(--ink);border-radius:10px;font-size:14px}
+.held-why ul{margin:6px 0 0;padding-left:18px}
+.fu{font-size:14px;color:var(--ink-2);margin:0}
+.grid-svg text{font-family:var(--sans);fill:var(--ink-2);font-size:12px}
+.grid-svg .lab{fill:var(--ink);font-size:13px}
+.bars{display:grid;gap:10px;margin:18px 0 0;max-width:640px}
+.bar{display:grid;grid-template-columns:minmax(0,16em) minmax(0,1fr) 3em;gap:12px;align-items:center;font-size:14px}
+.bar i{display:block;height:12px;border-radius:3px;background:var(--ink)}
+.bar .n{text-align:right}
+@media (max-width:760px){.sumbar{grid-template-columns:1fr}.sumbar div+div{border-left:0;border-top:1px solid var(--rule-soft)}.bar{grid-template-columns:minmax(0,1fr) 3em}.bar .track{grid-column:1/-1;grid-row:2}.boardwrap,.detail{padding-left:18px;padding-right:18px}}
+</style></head><body><main>
