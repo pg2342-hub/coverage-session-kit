@@ -1,0 +1,88 @@
+
+<div class="head">
+<h1>Coverage session kit</h1>
+<p class="lead">Turns an industrials coverage team's live deals into ready-to-run onboarding sessions for an AI research tool: the questions a banker would ask about each announced deal, with answers whose every number is checked against the SEC filing before a banker sees it.</p>
+</div>
+
+<section class="verdict" aria-labelledby="verdict-h">
+  <div class="vhead"><h2 id="verdict-h">__N_DEALS__ real deals, __N_WF__ session questions each, __N_RUNS__ runs</h2><p>Goes in the kit: <b>every number traced on all __N_RUNS__ runs</b></p></div>
+  <div class="sumbar">
+    <div><b>__SLOTS_READY__ of __SLOTS_TOTAL__</b><span>session questions ready for a banker</span></div>
+    <div><b>__FIGS_OK__ of __FIGS_TOTAL__</b><span>numbers traced to the release or a filing</span></div>
+    <div><b>__HELD_ANSWERS__</b><span>answers held back by code for a person to fix</span></div>
+  </div>
+  <div class="boardwrap">
+    <div class="seg" role="radiogroup" aria-label="Which deals to show">
+      <button type="button" role="radio" aria-checked="true" data-f="all">All deals&nbsp; <span>__N_DEALS__</span></button>
+      <button type="button" role="radio" aria-checked="false" data-f="full">Fully ready&nbsp; <span>__DEALS_FULL__</span></button>
+      <button type="button" role="radio" aria-checked="false" data-f="gap">Something held&nbsp; <span>__DEALS_GAP__</span></button>
+    </div>
+    <div class="board" id="board"></div>
+  </div>
+  <div class="legend"><span><i class="pass"></i>Run passed every check</span><span><i class="fail"></i>Run held back</span><span>Each tile is one deal: four questions, three runs each. Select a tile to open its session.</span></div>
+  <div class="detail" id="detail" aria-live="polite"></div>
+</section>
+
+<div class="layout">
+<div class="content">
+  <h2 id="why">Why start from the team's own deals</h2>
+  <p class="point">An evaluation is won when bankers find a few repeatable uses in their first week. Sessions built on the deals a group already follows land faster than generic demos, but one wrong number in front of a managing director costs more than the session earns. The kit does the preparation and refuses to show anything it cannot trace.</p>
+
+  <h2 id="grid">Every question, every run</h2>
+  <p class="note" style="margin-top:0">Rows are deals, columns are the four session questions, and each square is one run. A question goes in the kit only when all three of its squares are green.</p>
+  __GRID_SVG__
+
+  <h2 id="caught">What the code caught</h2>
+  <p class="note" style="margin-top:0">Reasons an answer was held back, across all __ANSWERS_TOTAL__ answers. One answer can be held for more than one reason.</p>
+  <div class="bars">__BARS__</div>
+  __CAUGHT_NOTE__
+
+  <h2 id="how">How it works</h2>
+  <p class="note" style="margin-top:0">For each deal, the kit pulls the buyer's announcement (Exhibit 99.1 to its 8-K) and a few of the buyer's own XBRL facts filed before the announcement, from SEC EDGAR. Claude (__MODEL__) answers four questions a coverage banker would ask, and returns each number with its source: an exact quote from the release, a named filing fact, or a formula over other numbers. Code then checks that every quote appears in the release, every number appears in its quote, filing facts match, the arithmetic holds, and the answer text contains no number without a checked source. Each question runs three times; one miss holds it back.</p>
+</div>
+
+<aside class="side" aria-label="About this build">
+  <nav aria-label="On this page"><a href="#verdict-h">The kit</a><a href="#why">Why the team's own deals</a><a href="#grid">Every question, every run</a><a href="#caught">What the code caught</a><a href="#how">How it works</a></nav>
+  <div><h3>Data</h3><p>Real and public: __N_DEALS__ acquisitions announced by US-listed industrials companies between __FIRST_DATE__ and __LAST_DATE__, with each buyer's press release and XBRL facts from SEC EDGAR. Nothing is synthetic. The sample banker questions are written for the build. Answers are Claude's, recorded through the Message Batches API for $__SPEND__ in total.</p></div>
+  <div><h3>Run it yourself</h3><p>Python 3.12. The checks and the page use the recorded runs and need no API key.</p><pre>pip install -e ".[dev]"
+pytest -q
+python scripts/report.py
+python scripts/build_page.py</pre></div>
+  <div><a class="pill" href="https://github.com/pg2342-hub/coverage-session-kit">Code on GitHub</a></div>
+</aside>
+</div>
+</main>
+<script>
+const DATA=__DATA__;
+const WF=["snapshot","scale","valuation","call_prep"];
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const fmt=(f)=>{const v=f.value;if(f.unit==="usd_m")return v>=1000?"$"+(v/1000).toLocaleString("en-US",{maximumFractionDigits:2})+" billion":"$"+v.toLocaleString("en-US",{maximumFractionDigits:1})+" million";if(f.unit==="multiple")return v+"x";if(f.unit==="percent")return v+"%";return v.toLocaleString("en-US");};
+const board=document.getElementById("board"),detail=document.getElementById("detail");
+DATA.deals.forEach((d,i)=>{
+ const t=document.createElement("button");t.type="button";t.className="tile";t.dataset.i=i;
+ t.dataset.full=String(d.ready===d.slots.length);t.setAttribute("aria-pressed","false");
+ const slots=d.slots.map(s=>`<span class="slot" title="${esc(s.name)}">${s.runs.map(r=>`<i class="dot ${r.status}"></i>`).join("")}</span>`).join("");
+ t.innerHTML=`<span class="tk">${esc(d.ticker)} · ${esc(d.announced)}</span><b>${esc(d.buyer)}</b><span class="sub">${esc(d.subsector)}</span><span class="slots">${slots}</span><span class="cnt"><b>${d.ready} of ${d.slots.length}</b> questions ready</span>`;
+ t.setAttribute("aria-label",`${d.buyer}: ${d.ready} of ${d.slots.length} questions ready`);
+ t.addEventListener("click",()=>open(i));board.appendChild(t);
+});
+function open(i){
+ document.querySelectorAll(".tile").forEach(t=>t.setAttribute("aria-pressed",String(+t.dataset.i===i)));
+ const d=DATA.deals[i];
+ detail.innerHTML=`<div class="dhead"><h3>${esc(d.buyer)} session</h3><a href="${esc(d.release_url)}">Announcement on SEC EDGAR</a></div>`+d.slots.map(s=>{
+  const nReady=s.runs.filter(r=>r.status==="ready").length;
+  const badge=s.ready_all?'<span class="badge ready">READY</span>':nReady?`<span class="badge part">HELD · ${nReady} of ${s.runs.length} runs passed</span>`:'<span class="badge held">HELD</span>';
+  const figs=s.figures.length?`<table class="figs"><tbody>${s.figures.map(f=>`<tr><td>${esc(f.label)}</td><td class="n">${esc(fmt(f))}</td><td class="src">${esc(f.source)}${f.ok?"":`<br><b>${esc(f.why)}</b>`}</td><td>${f.ok?'<span class="ok">Traced</span>':'<span class="no">Not traced</span>'}</td></tr>`).join("")}</tbody></table>`:"";
+  const heldRuns=s.runs.filter(r=>r.status!=="ready");
+  const why=heldRuns.length?`<div class="held-why">Held on ${heldRuns.map(r=>"run "+r.run).join(", ")}:<ul>${[...new Set(heldRuns.flatMap(r=>r.reasons))].slice(0,5).map(x=>`<li>${esc(x)}</li>`).join("")}</ul></div>`:"";
+  const nd=s.not_disclosed.length?`<p class="nd">Not in the sources: ${s.not_disclosed.map(esc).join("; ")}</p>`:"";
+  return `<div class="wf"><div class="wfh"><b>${esc(s.name)}</b>${badge}</div><div class="wfb"><div class="ask">${esc(s.banker_prompt||s.sample_prompt)}</div><p class="ans">${esc(s.answer)}</p>${nd}${figs}${why}<p class="fu">Next question for the session: ${esc(s.follow_up)}</p><p class="fu">Shown: run ${s.shown_run}.</p></div></div>`;
+ }).join("");
+}
+const seg=[...document.querySelectorAll(".seg button")];
+seg.forEach(b=>b.addEventListener("click",()=>{
+ seg.forEach(x=>x.setAttribute("aria-checked",String(x===b)));
+ document.querySelectorAll(".tile").forEach(t=>{t.hidden=b.dataset.f==="full"?t.dataset.full!=="true":b.dataset.f==="gap"?t.dataset.full==="true":false;});
+}));
+open(DATA.deals.findIndex(d=>d.ready===d.slots.length)>=0?DATA.deals.findIndex(d=>d.ready===d.slots.length):0);
+</script></body></html>

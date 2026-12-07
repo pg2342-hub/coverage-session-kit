@@ -1,0 +1,12 @@
+[
+  {"id": "ecg", "buyer": "Everus Construction Group", "ticker": "ECG", "cik": 2015845, "announced": "2026-07-31", "adsh": "0002015845-26-000042", "file": "ex99-max7312026.htm", "subsector": "Building services"},
+  {"id": "ttmi", "buyer": "TTM Technologies", "ticker": "TTMI", "cik": 1116942, "announced": "2026-08-17", "adsh": "0001193125-26-353148", "file": "d375900dex991.htm", "subsector": "Electronics manufacturing"},
+  {"id": "cr", "buyer": "Crane Company", "ticker": "CR", "cik": 1944013, "announced": "2026-09-14", "adsh": "0001628280-26-061780", "file": "ex991trilliumannouncement.htm", "subsector": "Flow control"},
+  {"id": "air", "buyer": "AAR Corp", "ticker": "AIR", "cik": 1750, "announced": "2026-09-29", "adsh": "0001104659-26-111482", "file": "tm2626100d3_ex99-1.htm", "subsector": "Aerospace aftermarket"},
+  {"id": "dsgr", "buyer": "Distribution Solutions Group", "ticker": "DSGR", "cik": 703604, "announced": "2026-10-14", "adsh": "0001193125-26-421808", "file": "d172705dex991.htm", "subsector": "Industrial distribution"},
+  {"id": "cgnx", "buyer": "Cognex", "ticker": "CGNX", "cik": 851205, "announced": "2026-09-22", "adsh": "0000851205-26-000071", "file": "exhibit991-pressrelease.htm", "subsector": "Machine vision"},
+  {"id": "fele", "buyer": "Franklin Electric", "ticker": "FELE", "cik": 38725, "announced": "2026-10-28", "adsh": "0000038725-26-000066", "file": "a10272026ex991challengepum.htm", "subsector": "Pumps and water"},
+  {"id": "cnm", "buyer": "Core & Main", "ticker": "CNM", "cik": 1856525, "announced": "2026-12-03", "adsh": "0001193125-26-485974", "file": "d93295dex991.htm", "subsector": "Infrastructure distribution"},
+  {"id": "cdnl", "buyer": "Cardinal Infrastructure Group", "ticker": "CDNL", "cik": 2079999, "announced": "2026-10-19", "adsh": "0001193125-26-424737", "file": "cdnl-ex99_1.htm", "subsector": "Civil construction"},
+  {"id": "altg", "buyer": "Alta Equipment Group", "ticker": "ALTG", "cik": 1759824, "announced": "2026-11-23", "adsh": "0001193125-26-472368", "file": "altg-ex99_1.htm", "subsector": "Equipment dealers"}
+]
