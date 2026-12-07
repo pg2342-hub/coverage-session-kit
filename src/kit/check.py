@@ -35,6 +35,16 @@ _MONEY = re.compile(r"\$\s?" + _NUM + r"\s*(million|billion|thousand|[mbk]\b)?",
 _MULT = re.compile(_NUM + r"\s*(?:x\b|times\b)", re.I)
 _PCT = re.compile(_NUM + r"\s*(?:%|percent\b)", re.I)
 _PLAIN = re.compile(r"(?<![\w$.])" + _NUM + r"(?![\w%])")
+_WORD_VALUES = {
+    w: i
+    for i, w in enumerate(
+        "zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen "
+        "seventeen eighteen nineteen twenty".split()
+    )
+}
+# Spelled-out counts are read in quotes (a release may say "eight locations"); in the answer text they are
+# words, not figures, so check_output reads answer numbers without them.
+_WORDS = re.compile(r"\b(" + "|".join(_WORD_VALUES) + r")\b", re.IGNORECASE)
 _SCALE = {"billion": 1000.0, "b": 1000.0, "million": 1.0, "m": 1.0, "thousand": 0.001, "k": 0.001, None: 1e-6}
 
 
@@ -43,7 +53,7 @@ def _num(whole: str, frac: str | None) -> tuple[float, int]:
     return float(s), len(frac) if frac else 0
 
 
-def numbers_in(text: str) -> list[dict]:
+def numbers_in(text: str, words: bool = True) -> list[dict]:
     """Numbers with their unit as written. Money goes to USD millions. Years and dates are left out."""
     found: list[dict] = []
     taken: list[tuple[int, int]] = []
@@ -71,14 +81,25 @@ def numbers_in(text: str) -> list[dict]:
             continue  # a year
         before = text[max(0, m.start() - 12) : m.start()].lower()
         after = text[m.end() : m.end() + 3]
-        if re.search(r"(\b(q|fy|h)|\bquarter\s|[-/])$", before) or after.startswith(("-", "/")):
-            continue  # Q3, FY25, dates
+        if re.search(r"(\b(q|fy|h)|\bquarter\s|\d[-/])$", before) or re.match(r"[-/]\d", after):
+            continue  # Q3, FY25, dates such as 10-19 or 2026-10
         if re.search(
             r"(january|february|march|april|may|june|july|august|september|october|november|december)\s*$",
             before,
         ):
             continue  # a day of the month
         found.append({"unit": "count", "value": v, "decimals": d, "scale": 1.0, "text": m.group(0)})
+    for m in _WORDS.finditer(text) if words else ():
+        if free(m):
+            found.append(
+                {
+                    "unit": "count",
+                    "value": float(_WORD_VALUES[m.group(1).lower()]),
+                    "decimals": 0,
+                    "scale": 1.0,
+                    "text": m.group(0),
+                }
+            )
     return found
 
 
@@ -165,7 +186,7 @@ def check_output(out: dict, release: str, facts: dict) -> dict:
         record(fid, False, "formula: circular inputs")
 
     loose: list[str] = []
-    for n in numbers_in(out.get("answer", "")):
+    for n in numbers_in(out.get("answer", ""), words=False):
         match = any(
             figs[fid]["unit"] == n["unit"] and close(n["value"], good[fid], n["decimals"], n["scale"])
             for fid in good

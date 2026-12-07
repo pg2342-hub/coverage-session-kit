@@ -101,3 +101,10 @@ def test_wrong_arithmetic_is_caught():
 
 def test_norm_collapses_whitespace_and_quotes():
     assert norm("Crane’s  \n deal") == "crane's deal"
+
+
+def test_spelled_counts_and_hyphenated_numbers_in_quotes():
+    assert any(n["unit"] == "count" and n["value"] == 8 for n in numbers_in("a chain with eight locations"))
+    assert any(n["value"] == 180 for n in numbers_in("subject to a 180-day lock-up"))
+    assert numbers_in("filed 2026-10-19") == []
+    assert all(n["unit"] != "count" for n in numbers_in("one of the largest", words=False))
